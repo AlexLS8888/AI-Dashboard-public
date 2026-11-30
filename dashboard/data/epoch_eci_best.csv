@@ -1,279 +1,284 @@
 release_date,model_name,organization,eci,eci_ci_low,eci_ci_high,model_slug
-2026-11-09,Claude Fable 5.2,Anthropic,173.4,170.04,177.22,claude-fable-5-2
-2026-11-17,GPT-6.2 Astra,OpenAI,172.82,169.37,176.94,gpt-6-2-astra
-2026-11-10,Gemini 4 Carbon,Google DeepMind,169.68,166.58,173.14,gemini-4-carbon
-2026-09-03,GPT-6 Astra,OpenAI,169.21,166.41,172.49,gpt-6-astra
-2026-09-22,Claude Opus 5.5,Anthropic,168.67,165.92,171.96,claude-opus-5-5
-2026-09-29,GPT-6.1 Sol,OpenAI,168.61,165.69,171.91,gpt-6-1-sol
-2026-10-26,GPT-6.1 Terra,OpenAI,167.71,164.86,171.04,gpt-6-1-terra
-2026-09-01,Claude Fable 5.1,Anthropic,167.06,164.41,170.13,claude-fable-5-1
-2026-11-12,Gemini 4 Hydrogen,Google DeepMind,166.81,163.99,170.1,gemini-4-hydrogen
-2026-09-28,Claude Sonnet 5.5,Anthropic,166.6,163.92,169.61,claude-sonnet-5-5
-2026-10-13,Gemini 4 Argon,Google DeepMind,166.53,163.94,169.47,gemini-4-argon
-2026-07-24,Claude Opus 5,Anthropic,164.72,162.27,167.48,claude-opus-5
-2026-06-09,Claude Fable 5,Anthropic,164.18,161.82,166.91,claude-fable-5
-2026-09-22,GPT-6 Sol,OpenAI,163.83,161.39,166.55,gpt-6-sol
-2026-07-09,GPT-5.6 Sol,OpenAI,163.02,160.72,165.58,gpt-5-6-sol
-2026-04-23,GPT-5.5 Pro,OpenAI,162.78,160.07,165.88,gpt-5-5-pro
-2026-10-12,Muse Wonder,Meta AI,161.74,159.37,164.29,muse-wonder
-2026-10-23,Kimi K3.1 Pro,Moonshot,161.2,158.95,163.74,kimi-k3-1-pro
-2026-07-09,GPT-5.6 Terra,OpenAI,160.8,158.49,163.29,gpt-5-6-terra
-2026-10-07,Claude Haiku 5.5,Anthropic,160.33,158.18,162.69,claude-haiku-5-5
-2026-03-05,GPT-5.4 Pro,OpenAI,160.31,157.93,163.02,gpt-5-4-pro
-2026-04-23,GPT-5.5,OpenAI,160.19,158.19,162.43,gpt-5-5
-2026-05-28,Claude Opus 4.8,Anthropic,159.9,157.83,162.21,claude-opus-4-8
+2026-11-09,Claude Fable 5.2,Anthropic,173.16,169.73,176.88,claude-fable-5-2
+2026-11-18,Gemini 4 Neon,Google DeepMind,171.79,168.42,175.65,gemini-4-neon
+2026-11-17,GPT-6.2 Astra,OpenAI,171.64,168.26,175.45,gpt-6-2-astra
+2026-11-10,Gemini 4 Carbon,Google DeepMind,169.1,166.14,172.48,gemini-4-carbon
+2026-09-03,GPT-6 Astra,OpenAI,169.09,166.22,172.36,gpt-6-astra
+2026-09-22,Claude Opus 5.5,Anthropic,168.51,165.72,171.64,claude-opus-5-5
+2026-09-29,GPT-6.1 Sol,OpenAI,168.49,165.62,171.66,gpt-6-1-sol
+2026-10-26,GPT-6.1 Terra,OpenAI,167.35,164.52,170.48,gpt-6-1-terra
+2026-09-01,Claude Fable 5.1,Anthropic,166.94,164.28,169.86,claude-fable-5-1
+2026-11-12,Gemini 4 Hydrogen,Google DeepMind,166.53,163.74,169.59,gemini-4-hydrogen
+2026-10-13,Gemini 4 Argon,Google DeepMind,166.52,163.83,169.5,gemini-4-argon
+2026-09-28,Claude Sonnet 5.5,Anthropic,166.43,163.8,169.41,claude-sonnet-5-5
+2026-07-24,Claude Opus 5,Anthropic,164.63,162.16,167.33,claude-opus-5
+2026-06-09,Claude Fable 5,Anthropic,164.12,161.77,166.72,claude-fable-5
+2026-09-22,GPT-6 Sol,OpenAI,163.69,161.3,166.27,gpt-6-sol
+2026-07-09,GPT-5.6 Sol,OpenAI,162.97,160.66,165.54,gpt-5-6-sol
+2026-04-23,GPT-5.5 Pro,OpenAI,162.78,160.16,165.71,gpt-5-5-pro
+2026-11-17,GPT-6.2 Sol,OpenAI,162.63,159.55,165.99,gpt-6-2-sol
+2026-10-12,Muse Wonder,Meta AI,161.84,159.56,164.37,muse-wonder
+2026-10-23,Kimi K3.1 Pro,Moonshot,161.11,158.88,163.52,kimi-k3-1-pro
+2026-07-09,GPT-5.6 Terra,OpenAI,160.74,158.57,163.15,gpt-5-6-terra
+2026-03-05,GPT-5.4 Pro,OpenAI,160.3,157.95,162.91,gpt-5-4-pro
+2026-04-23,GPT-5.5,OpenAI,160.19,158.17,162.41,gpt-5-5
+2026-10-07,Claude Haiku 5.5,Anthropic,160.19,158.11,162.53,claude-haiku-5-5
+2026-11-16,Qwen4-Max,Alibaba,159.97,157.73,162.44,qwen4-max
+2026-05-28,Claude Opus 4.8,Anthropic,159.87,157.83,162.1,claude-opus-4-8
 2026-10-17,DeepSeek V4.1 Flash 1017,DeepSeek,159.41,157.01,162.0,deepseek-v4-1-flash-1017
-2026-09-02,Gemini 3.8 Flash,Google DeepMind,158.81,156.82,161.01,gemini-3-8-flash
-2026-07-16,Kimi K3,Moonshot,158.61,156.66,160.8,kimi-k3
-2026-08-13,Gemini 3.7 Flash,Google DeepMind,158.4,156.47,160.58,gemini-3-7-flash
-2026-09-02,Muse Spark 1.3,Meta AI,158.24,156.16,160.48,muse-spark-1-3
-2026-03-05,GPT-5.4,OpenAI,157.89,156.04,159.97,gpt-5-4
-2026-08-12,Grok 4.6,xAI,157.82,155.9,159.99,grok-4-6
-2026-08-02,Qwen 3.8 Max,Alibaba,157.55,155.52,159.85,qwen-3-8-max
-2026-04-16,Claude Opus 4.7,Anthropic,157.49,155.63,159.56,claude-opus-4-7
-2025-12-11,GPT-5.2 Pro,OpenAI,157.35,155.06,159.95,gpt-5-2-pro
-2026-08-14,GLM-5.3,Z.ai (Zhipu AI),157.1,155.01,159.42,glm-5-3
+2026-09-02,Gemini 3.8 Flash,Google DeepMind,158.8,156.85,160.97,gemini-3-8-flash
+2026-11-09,Muse Ember,Meta AI,158.7,156.01,161.48,muse-ember
+2026-07-16,Kimi K3,Moonshot,158.55,156.6,160.68,kimi-k3
+2026-08-13,Gemini 3.7 Flash,Google DeepMind,158.39,156.42,160.51,gemini-3-7-flash
+2026-09-02,Muse Spark 1.3,Meta AI,158.2,156.11,160.47,muse-spark-1-3
+2026-03-05,GPT-5.4,OpenAI,157.88,156.03,159.96,gpt-5-4
+2026-08-12,Grok 4.6,xAI,157.75,155.81,159.82,grok-4-6
+2026-08-02,Qwen 3.8 Max,Alibaba,157.55,155.51,159.78,qwen-3-8-max
+2026-04-16,Claude Opus 4.7,Anthropic,157.48,155.65,159.46,claude-opus-4-7
+2025-12-11,GPT-5.2 Pro,OpenAI,157.36,155.12,159.9,gpt-5-2-pro
 2026-02-05,GPT-5.3 Codex,OpenAI,157.09,153.56,161.38,gpt-5-3-codex
-2026-09-09,DeepSeek V4.1 Flash,DeepSeek,157.01,155.05,159.2,deepseek-v4-1-flash
-2026-06-30,Claude Sonnet 5,Anthropic,156.9,154.92,159.06,claude-sonnet-5
-2026-07-09,GPT-5.6 Luna,OpenAI,156.72,154.87,158.77,gpt-5-6-luna
-2026-09-22,GPT-6 Luna,OpenAI,156.45,154.58,158.48,gpt-6-luna
-2026-09-21,Grok 4.7,xAI,156.43,154.51,158.52,grok-4-7
-2026-02-05,Claude Opus 4.6,Anthropic,156.33,154.61,158.27,claude-opus-4-6
-2026-02-19,Gemini 3.1 Pro,Google DeepMind,156.25,154.53,158.16,gemini-3-1-pro
-2026-09-01,Qwen3.8 Max (0902),Alibaba,155.99,153.89,158.32,qwen3-8-max-0902
-2026-08-13,DeepSeek V4 Pro 0813,DeepSeek,155.96,154.05,158.06,deepseek-v4-pro-0813
-2026-10-15,Muse Spark Open,Meta AI,155.47,153.34,157.75,muse-spark-open
-2026-05-19,Gemini 3.5 Flash,Google DeepMind,155.34,153.52,157.31,gemini-3-5-flash
-2026-07-21,Gemini 3.6 Flash,Google DeepMind,155.24,153.42,157.26,gemini-3-6-flash
-2026-08-05,Muse Spark 1.2,Meta AI,155.02,152.68,157.54,muse-spark-1-2
-2026-07-08,Grok 4.5,xAI,154.98,153.13,156.87,grok-4-5
-2026-07-09,Muse Spark 1.1,Meta AI,154.94,152.38,157.72,muse-spark-1-1
-2026-05-19,Qwen3.7-Max,Alibaba,154.57,152.61,156.75,qwen3-7-max
-2026-10-29,Mistral Large 4,Mistral AI,154.57,151.81,157.43,mistral-large-4
-2025-12-11,GPT-5.2,OpenAI,154.53,152.9,156.3,gpt-5-2
-2026-07-31,DeepSeek V4 Flash 0731,DeepSeek,154.43,152.61,156.4,deepseek-v4-flash-0731
-2026-08-20,GLM-5.3-Flash,Z.ai (Zhipu AI),153.77,151.95,155.78,glm-5-3-flash
-2026-04-08,Muse Spark,Meta AI,153.15,150.95,155.46,muse-spark
-2026-06-16,GLM-5.2,Z.ai (Zhipu AI),153.07,151.34,154.91,glm-5-2
-2025-11-18,Gemini 3 Pro,Google DeepMind,153.04,151.47,154.75,gemini-3-pro
-2026-02-17,Claude Sonnet 4.6,Anthropic,152.85,151.24,154.53,claude-sonnet-4-6
-2026-10-06,Mistral Large 4,Mistral AI,152.74,150.84,154.68,mistral-large-4-preview
-2026-08-14,Qwen 3.8 27B,Alibaba,152.63,150.65,154.67,qwen-3-8-27b
-2025-12-17,Gemini 3 Flash,Google DeepMind,152.35,150.75,154.06,gemini-3-flash
-2026-02-17,Grok 4.20,xAI,152.26,150.53,154.12,grok-4-20
-2025-11-24,Claude Opus 4.5,Anthropic,151.87,150.35,153.45,claude-opus-4-5
-2026-04-20,Kimi K2.6,Moonshot,151.6,149.87,153.43,kimi-k2-6
-2025-10-07,GPT-5 Pro,OpenAI,151.3,149.36,153.35,gpt-5-pro
-2026-06-12,Kimi K2.7 Code,Moonshot,151.17,149.18,153.25,kimi-k2-7-code
-2025-11-13,GPT-5.1,OpenAI,150.93,149.35,152.57,gpt-5-1
-2026-10-05,Beam 1.0,Reflection,150.84,148.56,153.14,beam-1-0
-2026-07-15,Inkling-Small,Thinking Machines,150.77,149.02,152.54,inkling-small
-2026-04-07,GLM-5.1,Z.ai (Zhipu AI),150.71,148.66,152.82,glm-5-1
-2026-04-24,DeepSeek-V4-Pro,DeepSeek,150.19,148.42,151.99,deepseek-v4-pro
+2026-08-14,GLM-5.3,Z.ai (Zhipu AI),157.03,154.95,159.3,glm-5-3
+2026-09-09,DeepSeek V4.1 Flash,DeepSeek,156.98,155.05,159.13,deepseek-v4-1-flash
+2026-06-30,Claude Sonnet 5,Anthropic,156.87,154.82,159.04,claude-sonnet-5
+2026-07-09,GPT-5.6 Luna,OpenAI,156.73,154.86,158.69,gpt-5-6-luna
+2026-09-22,GPT-6 Luna,OpenAI,156.4,154.56,158.35,gpt-6-luna
+2026-09-21,Grok 4.7,xAI,156.38,154.49,158.39,grok-4-7
+2026-02-05,Claude Opus 4.6,Anthropic,156.34,154.63,158.19,claude-opus-4-6
+2026-02-19,Gemini 3.1 Pro,Google DeepMind,156.26,154.53,158.13,gemini-3-1-pro
+2026-08-13,DeepSeek V4 Pro 0813,DeepSeek,155.98,154.1,158.0,deepseek-v4-pro-0813
+2026-09-01,Qwen3.8 Max (0902),Alibaba,155.95,153.86,158.15,qwen3-8-max-0902
+2026-10-15,Muse Spark Open,Meta AI,155.47,153.42,157.63,muse-spark-open
+2026-05-19,Gemini 3.5 Flash,Google DeepMind,155.45,153.67,157.34,gemini-3-5-flash
+2026-07-21,Gemini 3.6 Flash,Google DeepMind,155.25,153.42,157.23,gemini-3-6-flash
+2026-08-05,Muse Spark 1.2,Meta AI,154.97,152.71,157.33,muse-spark-1-2
+2026-07-08,Grok 4.5,xAI,154.97,153.21,156.86,grok-4-5
+2026-07-09,Muse Spark 1.1,Meta AI,154.87,152.25,157.62,muse-spark-1-1
+2026-05-19,Qwen3.7-Max,Alibaba,154.64,152.69,156.72,qwen3-7-max
+2026-10-29,Mistral Large 4,Mistral AI,154.6,151.88,157.42,mistral-large-4
+2025-12-11,GPT-5.2,OpenAI,154.52,152.91,156.19,gpt-5-2
+2026-07-31,DeepSeek V4 Flash 0731,DeepSeek,154.45,152.54,156.51,deepseek-v4-flash-0731
+2026-08-20,GLM-5.3-Flash,Z.ai (Zhipu AI),153.76,152.01,155.6,glm-5-3-flash
+2026-04-08,Muse Spark,Meta AI,153.16,150.96,155.42,muse-spark
+2026-06-16,GLM-5.2,Z.ai (Zhipu AI),153.05,151.4,154.83,glm-5-2
+2025-11-18,Gemini 3 Pro,Google DeepMind,153.03,151.46,154.65,gemini-3-pro
+2026-11-20,Inkling 2 Mini,Thinking Machines,153.0,150.78,155.32,inkling-2-mini
+2026-02-17,Claude Sonnet 4.6,Anthropic,152.88,151.22,154.65,claude-sonnet-4-6
+2026-10-06,Mistral Large 4,Mistral AI,152.78,150.93,154.73,mistral-large-4-preview
+2026-08-14,Qwen 3.8 27B,Alibaba,152.69,150.72,154.76,qwen-3-8-27b
+2025-12-17,Gemini 3 Flash,Google DeepMind,152.37,150.8,153.95,gemini-3-flash
+2026-02-17,Grok 4.20,xAI,152.34,150.64,154.09,grok-4-20
+2025-11-24,Claude Opus 4.5,Anthropic,151.84,150.36,153.38,claude-opus-4-5
+2026-04-20,Kimi K2.6,Moonshot,151.74,150.01,153.54,kimi-k2-6
+2025-10-07,GPT-5 Pro,OpenAI,151.29,149.38,153.29,gpt-5-pro
+2026-06-12,Kimi K2.7 Code,Moonshot,151.13,149.19,153.15,kimi-k2-7-code
+2025-11-13,GPT-5.1,OpenAI,150.96,149.44,152.62,gpt-5-1
+2026-10-05,Beam 1.0,Reflection,150.85,148.67,153.06,beam-1-0
+2026-07-15,Inkling-Small,Thinking Machines,150.84,149.13,152.61,inkling-small
+2026-04-07,GLM-5.1,Z.ai (Zhipu AI),150.71,148.73,152.7,glm-5-1
+2026-04-24,DeepSeek-V4-Pro,DeepSeek,150.22,148.59,151.96,deepseek-v4-pro
 2025-11-19,GPT-5.1-Codex-Max,OpenAI,150.16,148.14,152.6,gpt-5-1-codex-max
 2025-08-07,GPT-5,OpenAI,150.0,,,gpt-5
-2026-04-17,Grok 4.3 Beta,xAI,149.92,147.98,151.86,grok-4-3-beta
-2026-04-20,Qwen 3.6 Max (Preview),Alibaba,149.86,147.92,151.88,qwen-3-6-max-preview
-2026-03-17,GPT-5.4 Mini,OpenAI,149.37,147.71,151.13,gpt-5-4-mini
+2026-04-17,Grok 4.3 Beta,xAI,149.95,148.08,151.9,grok-4-3-beta
+2026-04-20,Qwen 3.6 Max (Preview),Alibaba,149.88,147.86,151.99,qwen-3-6-max-preview
+2026-03-17,GPT-5.4 Mini,OpenAI,149.38,147.75,151.03,gpt-5-4-mini
 ,MiMo-V2.5-Pro,Xiaomi Corp,149.27,143.75,151.96,mimo-v2-5-pro
-2026-03-31,Qwen 3.6 Plus,Alibaba,148.87,146.85,150.91,qwen-3-6-plus
-2026-01-27,Kimi K2.5,Moonshot,148.79,147.29,150.33,kimi-k2-5
-2026-07-15,Inkling,Thinking Machines,148.39,146.76,150.08,inkling
-2026-02-13,Qwen3.5 397B-A17B,Alibaba,147.96,145.86,150.13,qwen3-5-397b-a17b
-2026-06-02,Qwen3.7-Plus,Alibaba,147.92,145.96,150.02,qwen3-7-plus
-2026-06-01,MiniMax-M3,MiniMax,147.84,145.68,149.96,minimax-m3
-2025-09-29,Claude Sonnet 4.5,Anthropic,147.56,146.13,149.07,claude-sonnet-4-5
-2025-06-10,o3-pro,OpenAI,147.47,145.65,149.36,o3-pro
-2026-02-16,Qwen 3.5 Plus (hosted 397B-A17B),Alibaba,147.29,145.41,149.16,qwen-3-5-plus-hosted-397b-a17b
-2025-04-16,o3,OpenAI,147.02,145.54,148.55,o3
-2026-06-04,Nemotron 3 Ultra,Nvidia,147.02,144.86,149.16,nemotron-3-ultra
-2025-07-09,Grok 4,xAI,146.91,145.45,148.37,grok-4
-2026-04-24,DeepSeek-V4-Flash,DeepSeek,146.91,143.68,150.18,deepseek-v4-flash
-2026-04-22,Qwen3.6 27B,Alibaba,146.72,144.63,148.91,qwen3-6-27b
+2026-03-31,Qwen 3.6 Plus,Alibaba,148.88,146.86,150.89,qwen-3-6-plus
+2026-01-27,Kimi K2.5,Moonshot,148.79,147.32,150.3,kimi-k2-5
+2026-07-15,Inkling,Thinking Machines,148.44,146.93,150.04,inkling
+2026-06-02,Qwen3.7-Plus,Alibaba,147.96,145.95,149.99,qwen3-7-plus
+2026-02-13,Qwen3.5 397B-A17B,Alibaba,147.92,145.8,150.03,qwen3-5-397b-a17b
+2026-06-01,MiniMax-M3,MiniMax,147.82,145.68,149.94,minimax-m3
+2025-09-29,Claude Sonnet 4.5,Anthropic,147.59,146.19,149.0,claude-sonnet-4-5
+2025-06-10,o3-pro,OpenAI,147.46,145.65,149.21,o3-pro
+2026-02-16,Qwen 3.5 Plus (hosted 397B-A17B),Alibaba,147.29,145.39,149.16,qwen-3-5-plus-hosted-397b-a17b
+2025-04-16,o3,OpenAI,147.06,145.64,148.53,o3
+2026-06-04,Nemotron 3 Ultra,Nvidia,147.0,144.9,149.11,nemotron-3-ultra
+2025-07-09,Grok 4,xAI,146.97,145.47,148.49,grok-4
+2026-04-24,DeepSeek-V4-Flash,DeepSeek,146.83,143.48,150.16,deepseek-v4-flash
+2026-04-22,Qwen3.6 27B,Alibaba,146.75,144.64,148.87,qwen3-6-27b
 2026-02-12,MiniMax-M2.5,MiniMax,146.68,141.31,147.87,minimax-m2-5
-2026-02-11,GLM-5,Z.ai (Zhipu AI),146.53,144.88,148.14,glm-5
-2026-03-17,GPT-5.4 Nano,OpenAI,146.36,144.7,148.03,gpt-5-4-nano
+2026-02-11,GLM-5,Z.ai (Zhipu AI),146.49,144.93,148.04,glm-5
+2026-03-17,GPT-5.4 Nano,OpenAI,146.38,144.75,147.93,gpt-5-4-nano
 2026-02-24,Qwen3.5-122B-A10B,Alibaba,146.26,144.03,147.81,qwen3-5-122b-a10b
-2025-12-01,DeepSeek-V3.2,DeepSeek,146.26,144.73,147.77,deepseek-v3-2
-2025-08-07,GPT-5 mini,OpenAI,146.04,144.48,147.61,gpt-5-mini
+2025-12-01,DeepSeek-V3.2,DeepSeek,146.24,144.74,147.68,deepseek-v3-2
+2025-08-07,GPT-5 mini,OpenAI,146.06,144.53,147.58,gpt-5-mini
 2026-03-18,MiniMax-M2.7,MiniMax,145.88,138.62,147.97,minimax-m2-7
-2026-07-21,Gemini 3.5 Flash-Lite,Google DeepMind,145.63,144.02,147.23,gemini-3-5-flash-lite
-2025-11-06,Kimi K2 Thinking,Moonshot,145.46,143.65,147.29,kimi-k2-thinking
-2025-04-16,o4-mini,OpenAI,145.21,143.68,146.69,o4-mini
-2026-03-03,Gemini 3.1 Flash-Lite,Google,144.97,142.78,147.09,gemini-3-1-flash-lite
-2025-06-17,Gemini 2.5 Pro (Jun 2025),Google DeepMind,144.88,143.47,146.27,gemini-2-5-pro-jun-2025
-2025-08-05,Claude Opus 4.1,Anthropic,144.76,143.01,146.51,claude-opus-4-1
-2025-09-29,DeepSeek-V3.2-Exp,DeepSeek,144.39,142.15,146.7,deepseek-v3-2-exp
-2025-09-19,Grok 4 Fast,xAI,144.32,142.24,146.4,grok-4-fast
+2026-07-21,Gemini 3.5 Flash-Lite,Google DeepMind,145.63,143.97,147.26,gemini-3-5-flash-lite
+2025-11-06,Kimi K2 Thinking,Moonshot,145.47,143.69,147.25,kimi-k2-thinking
+2025-04-16,o4-mini,OpenAI,145.28,143.78,146.77,o4-mini
+2026-03-03,Gemini 3.1 Flash-Lite,Google,145.05,142.88,147.19,gemini-3-1-flash-lite
+2025-06-17,Gemini 2.5 Pro (Jun 2025),Google DeepMind,144.88,143.49,146.22,gemini-2-5-pro-jun-2025
+2025-08-05,Claude Opus 4.1,Anthropic,144.75,143.08,146.46,claude-opus-4-1
+2025-09-29,DeepSeek-V3.2-Exp,DeepSeek,144.42,142.14,146.77,deepseek-v3-2-exp
+2025-09-19,Grok 4 Fast,xAI,144.32,142.21,146.41,grok-4-fast
+2026-04-02,Gemma 4 31B IT,Google DeepMind,144.2,141.81,146.67,gemma-4-31b-it
 2026-07-27,Qwen3.7 Flash,Alibaba,144.14,141.82,146.18,qwen3-7-flash
-2026-04-02,Gemma 4 31B IT,Google DeepMind,144.12,141.72,146.6,gemma-4-31b-it
-2026-04-14,Qwen 3.6 35B-A3B,Alibaba,144.07,142.18,145.89,qwen-3-6-35b-a3b
-2026-02-24,Qwen3.5-35B-A3B,Alibaba,144.05,141.51,146.63,qwen3-5-35b-a3b
-2025-03-31,Gemini 2.5 Pro (Mar 2025),Google DeepMind,143.98,142.03,145.95,gemini-2-5-pro-mar-2025
-2026-02-25,Qwen 3.5 Flash (hosted 35B-A3B),Alibaba,143.83,141.9,145.71,qwen-3-5-flash-hosted-35b-a3b
-2026-04-27,Qwen 3.6 Flash,Alibaba,143.73,141.83,145.64,qwen-3-6-flash
-2025-12-22,GLM-4.7,Z.ai (Zhipu AI),143.34,141.39,145.28,glm-4-7
-2025-07-25,Qwen3-235B-A22B (Jul 2025),Alibaba,143.23,141.32,145.11,qwen3-235b-a22b-thinking-jul-2025
-2025-05-22,Claude Opus 4,Anthropic,142.85,141.26,144.43,claude-opus-4
-2025-10-15,Claude Haiku 4.5,Anthropic,142.74,141.04,144.41,claude-haiku-4-5
+2026-04-14,Qwen 3.6 35B-A3B,Alibaba,144.08,142.24,145.92,qwen-3-6-35b-a3b
+2026-02-24,Qwen3.5-35B-A3B,Alibaba,144.06,141.56,146.7,qwen3-5-35b-a3b
+2025-03-31,Gemini 2.5 Pro (Mar 2025),Google DeepMind,143.97,142.03,145.95,gemini-2-5-pro-mar-2025
+2026-02-25,Qwen 3.5 Flash (hosted 35B-A3B),Alibaba,143.88,141.97,145.81,qwen-3-5-flash-hosted-35b-a3b
+2026-04-27,Qwen 3.6 Flash,Alibaba,143.81,141.94,145.72,qwen-3-6-flash
+2025-12-22,GLM-4.7,Z.ai (Zhipu AI),143.37,141.49,145.25,glm-4-7
+2025-07-25,Qwen3-235B-A22B (Jul 2025),Alibaba,143.27,141.36,145.15,qwen3-235b-a22b-thinking-jul-2025
+2025-05-22,Claude Opus 4,Anthropic,142.86,141.3,144.39,claude-opus-4
+2025-10-15,Claude Haiku 4.5,Anthropic,142.76,141.07,144.36,claude-haiku-4-5
 2026-05-05,GPT-5.5 Instant,OpenAI,142.49,140.11,145.28,gpt-5-5-instant
-2025-09-24,Qwen3-Max,Alibaba,142.43,140.38,144.46,qwen3-max
-2025-09-25,Gemini 2.5 Flash,Google DeepMind,141.88,139.21,144.45,gemini-2-5-flash-sep-2025
-2025-05-22,Claude Sonnet 4,Anthropic,141.84,140.33,143.29,claude-sonnet-4
-2026-04-28,Mistral Medium 3.5,Mistral AI,141.58,138.33,144.71,mistral-medium-3-5
-2025-05-20,Gemini 2.5 Flash,Google DeepMind,141.57,139.36,143.64,gemini-2-5-flash-may-2025
-2026-04-02,Gemma 4 26B A4B,Google DeepMind,141.56,139.11,143.94,gemma-4-26b-a4b
-2025-07-12,Kimi K2,Moonshot,141.27,138.45,143.86,kimi-k2-jul-2025
-2024-12-17,o1,OpenAI,141.16,139.54,142.76,o1
-2025-02-24,Claude 3.7 Sonnet,Anthropic,141.03,139.38,142.59,claude-3-7-sonnet
+2025-09-24,Qwen3-Max,Alibaba,142.45,140.37,144.47,qwen3-max
+2025-09-25,Gemini 2.5 Flash,Google DeepMind,141.93,139.15,144.61,gemini-2-5-flash-sep-2025
+2025-05-22,Claude Sonnet 4,Anthropic,141.87,140.36,143.39,claude-sonnet-4
+2026-04-28,Mistral Medium 3.5,Mistral AI,141.65,138.47,144.68,mistral-medium-3-5
+2026-04-02,Gemma 4 26B A4B,Google DeepMind,141.59,139.12,144.02,gemma-4-26b-a4b
+2025-05-20,Gemini 2.5 Flash,Google DeepMind,141.58,139.41,143.66,gemini-2-5-flash-may-2025
+2025-07-12,Kimi K2,Moonshot,141.23,138.42,143.82,kimi-k2-jul-2025
+2024-12-17,o1,OpenAI,141.18,139.53,142.77,o1
+2025-02-24,Claude 3.7 Sonnet,Anthropic,141.02,139.43,142.56,claude-3-7-sonnet
 2025-09-05,Kimi K2,Moonshot,140.98,138.39,142.27,kimi-k2-sep-2025
-2025-08-21,DeepSeek-V3.1,DeepSeek,140.88,137.68,144.01,deepseek-v3-1
-2025-06-17,Gemini 2.5 Flash,Google DeepMind,140.79,138.32,143.13,gemini-2-5-flash-jun-2025
+2025-08-21,DeepSeek-V3.1,DeepSeek,140.88,137.67,144.04,deepseek-v3-1
+2025-06-17,Gemini 2.5 Flash,Google DeepMind,140.79,138.29,143.01,gemini-2-5-flash-jun-2025
 2025-09-30,GLM-4.6,"Z.ai (Zhipu AI),Tsinghua University",140.78,135.2,142.57,glm-4-6
-2025-05-28,DeepSeek-R1 (May 2025),DeepSeek,140.73,138.93,142.44,deepseek-r1-may-2025
-2025-04-17,Gemini 2.5 Flash,Google DeepMind,140.69,138.35,142.87,gemini-2-5-flash-apr-2025
-2025-01-31,o3-mini,OpenAI,140.63,138.9,142.25,o3-mini
-2025-05-06,Gemini 2.5 Pro (May 2025),Google DeepMind,140.63,138.31,142.96,gemini-2-5-pro-may-2025
-2025-08-05,gpt-oss-120b,OpenAI,140.21,138.34,142.03,gpt-oss-120b
-2025-04-09,Grok-3 mini,xAI,139.88,138.01,141.65,grok-3-mini
-2026-02-24,Qwen3.5-9B,Alibaba,139.5,137.31,141.66,qwen3-5-9b
-2025-08-07,GPT-5 nano,OpenAI,139.07,137.1,140.93,gpt-5-nano
-2025-01-20,DeepSeek-R1,DeepSeek,138.62,136.64,140.47,deepseek-r1
-2025-04-29,Qwen3-235B-A22B,Alibaba,138.4,136.04,140.72,qwen3-235b-a22b
-2025-07-30,Qwen3-30B-A3B (Jul 2025),Alibaba,138.32,135.75,140.81,qwen3-30b-a3b-thinking-jul-2025
-2025-07-25,Qwen3-235B-A22B (Jul 2025),Alibaba,138.03,135.7,140.23,qwen3-235b-a22b-instruct-jul-2025
-2025-04-09,Grok 3,xAI,137.55,135.63,139.38,grok-3
+2025-04-17,Gemini 2.5 Flash,Google DeepMind,140.74,138.46,142.95,gemini-2-5-flash-apr-2025
+2025-05-28,DeepSeek-R1 (May 2025),DeepSeek,140.7,138.94,142.43,deepseek-r1-may-2025
+2025-01-31,o3-mini,OpenAI,140.67,138.97,142.28,o3-mini
+2025-05-06,Gemini 2.5 Pro (May 2025),Google DeepMind,140.64,138.33,142.96,gemini-2-5-pro-may-2025
+2025-08-05,gpt-oss-120b,OpenAI,140.22,138.26,142.01,gpt-oss-120b
+2025-04-09,Grok-3 mini,xAI,139.86,138.1,141.57,grok-3-mini
+2026-02-24,Qwen3.5-9B,Alibaba,139.51,137.29,141.71,qwen3-5-9b
+2025-08-07,GPT-5 nano,OpenAI,139.1,137.16,140.91,gpt-5-nano
+2025-01-20,DeepSeek-R1,DeepSeek,138.56,136.7,140.31,deepseek-r1
+2025-04-29,Qwen3-235B-A22B,Alibaba,138.39,136.07,140.63,qwen3-235b-a22b
+2025-07-30,Qwen3-30B-A3B (Jul 2025),Alibaba,138.33,135.64,140.86,qwen3-30b-a3b-thinking-jul-2025
+2025-07-25,Qwen3-235B-A22B (Jul 2025),Alibaba,137.94,135.61,140.02,qwen3-235b-a22b-instruct-jul-2025
+2025-04-09,Grok 3,xAI,137.49,135.57,139.35,grok-3
 2025-01-20,DeepSeek-R1-Distill-Qwen-32B,DeepSeek,137.42,129.51,138.84,deepseek-r1-distill-qwen-32b
-2025-04-29,Qwen3-32B,Alibaba,136.85,134.39,139.13,qwen3-32b
-2025-02-27,GPT-4.5,OpenAI,136.47,134.39,138.43,gpt-4-5
-2025-03-05,QwQ-32B,Alibaba,136.44,133.66,139.1,qwq-32b
-2025-04-14,GPT-4.1,OpenAI,136.14,134.19,138.04,gpt-4-1
-2025-04-29,Qwen3-14B,Alibaba,136.06,133.32,138.65,qwen3-14b
+2025-04-29,Qwen3-32B,Alibaba,136.87,134.46,139.2,qwen3-32b
+2025-03-05,QwQ-32B,Alibaba,136.48,133.73,139.06,qwq-32b
+2025-02-27,GPT-4.5,OpenAI,136.45,134.38,138.4,gpt-4-5
+2025-04-29,Qwen3-14B,Alibaba,136.09,133.32,138.63,qwen3-14b
+2025-04-14,GPT-4.1,OpenAI,136.08,134.1,137.9,gpt-4-1
 2025-08-12,Mistral Medium 3.1,Mistral AI,135.67,132.27,137.04,mistral-medium-3-1
 2025-01-20,DeepSeek-R1-Distill-Qwen-14B,DeepSeek,135.44,127.65,138.1,deepseek-r1-distill-qwen-14b
-2025-02-05,Gemini 2.0 Pro,Google DeepMind,135.4,132.64,138.0,gemini-2-0-pro
-2024-09-12,o1-mini,OpenAI,135.27,133.0,137.31,o1-mini
-2025-03-24,DeepSeek-V3 (Mar 2025),DeepSeek,135.25,133.03,137.38,deepseek-v3-mar-2025
-2025-08-05,gpt-oss-20b,OpenAI,134.89,132.32,137.28,gpt-oss-20b
-2025-07-29,Qwen3-30B-A3B (Jul 2025),Alibaba,134.87,131.91,137.66,qwen3-30b-a3b-instruct-jul-2025
+2025-02-05,Gemini 2.0 Pro,Google DeepMind,135.41,132.66,138.04,gemini-2-0-pro
+2024-09-12,o1-mini,OpenAI,135.27,133.11,137.26,o1-mini
+2025-03-24,DeepSeek-V3 (Mar 2025),DeepSeek,135.25,133.06,137.35,deepseek-v3-mar-2025
+2025-08-05,gpt-oss-20b,OpenAI,134.93,132.39,137.31,gpt-oss-20b
+2025-07-29,Qwen3-30B-A3B (Jul 2025),Alibaba,134.91,132.02,137.68,qwen3-30b-a3b-instruct-jul-2025
 2024-12-11,Gemini 2.0 Flash,"Google DeepMind,Google",134.58,124.18,136.47,gemini-2-0-flash-dec-2024
-2025-04-14,GPT-4.1 mini,OpenAI,134.24,132.08,136.21,gpt-4-1-mini
-2025-04-29,Qwen3-30B-A3B,Alibaba,134.16,131.29,136.71,qwen3-30b-a3b
-2025-02-05,Gemini 2.0 Flash,"Google DeepMind,Google",134.02,131.7,136.21,gemini-2-0-flash-feb-2025
-2025-01-21,Gemini 2.0 Flash Thinking,"Google DeepMind,Google",133.63,130.65,136.4,gemini-2-0-flash-thinking-jan-2025
-2024-09-12,o1-preview,OpenAI,133.58,131.11,135.92,o1-preview
-2024-10-22,Claude 3.5 Sonnet (October 2024),Anthropic,133.36,131.15,135.46,claude-3-5-sonnet-october-2024
+2025-04-14,GPT-4.1 mini,OpenAI,134.21,132.12,136.11,gpt-4-1-mini
+2025-04-29,Qwen3-30B-A3B,Alibaba,134.18,131.46,136.71,qwen3-30b-a3b
+2025-02-05,Gemini 2.0 Flash,"Google DeepMind,Google",133.98,131.62,136.16,gemini-2-0-flash-feb-2025
+2025-01-21,Gemini 2.0 Flash Thinking,"Google DeepMind,Google",133.66,130.67,136.34,gemini-2-0-flash-thinking-jan-2025
+2024-09-12,o1-preview,OpenAI,133.6,131.17,135.83,o1-preview
+2024-10-22,Claude 3.5 Sonnet (October 2024),Anthropic,133.33,131.09,135.4,claude-3-5-sonnet-october-2024
 2025-06-10,Magistral Small 1.0,Mistral AI,133.09,129.42,134.37,magistral-small-1-0
-2025-06-17,Gemini 2.5 Flash-Lite,Google DeepMind,133.04,129.25,136.65,gemini-2-5-flash-lite-jun-2025
-2025-05-07,Mistral Medium 3,Mistral AI,132.8,130.12,135.29,mistral-medium-3
-2025-04-05,Llama 4 Maverick,Meta AI,132.19,129.85,134.31,llama-4-maverick
-2025-04-28,Qwen3-8B,Alibaba,132.07,128.93,134.94,qwen3-8b
+2025-06-17,Gemini 2.5 Flash-Lite,Google DeepMind,133.02,129.21,136.5,gemini-2-5-flash-lite-jun-2025
+2025-05-07,Mistral Medium 3,Mistral AI,132.82,130.24,135.19,mistral-medium-3
+2025-04-05,Llama 4 Maverick,Meta AI,132.19,129.88,134.29,llama-4-maverick
+2025-04-28,Qwen3-8B,Alibaba,132.1,129.13,134.75,qwen3-8b
 2025-06-20,Mistral Small 3.2,Mistral AI,131.75,126.77,133.9,mistral-small-3-2
-2024-12-26,DeepSeek-V3,DeepSeek,131.69,129.19,134.04,deepseek-v3
+2024-12-26,DeepSeek-V3,DeepSeek,131.65,129.05,133.96,deepseek-v3
 2025-09-18,Magistral Small 1.2,Mistral AI,131.43,125.89,133.44,magistral-small-1-2
-2025-01-25,Qwen2.5-Max,Alibaba,131.17,128.38,133.67,qwen2-5-max
-2024-09-24,Gemini 1.5 Pro,Google DeepMind,130.45,127.82,132.83,gemini-1-5-pro-sept-2024
+2025-01-25,Qwen2.5-Max,Alibaba,131.17,128.46,133.63,qwen2-5-max
+2024-09-24,Gemini 1.5 Pro,Google DeepMind,130.47,127.75,132.96,gemini-1-5-pro-sept-2024
 2024-06-20,Claude 3.5 Sonnet,Anthropic,130.0,,,claude-3-5-sonnet
-2024-12-12,Grok-2,xAI,129.79,127.02,132.35,grok-2-dec-2024
-2024-12-12,Phi-4,Microsoft Research,129.24,126.07,132.03,phi-4
-2024-11-20,GPT-4o,OpenAI,128.78,126.06,131.17,gpt-4o-nov-2024
+2024-12-12,Grok-2,xAI,129.77,126.96,132.35,grok-2-dec-2024
+2024-12-12,Phi-4,Microsoft Research,129.24,126.22,131.92,phi-4
+2024-11-20,GPT-4o,OpenAI,128.76,126.06,131.22,gpt-4o-nov-2024
 2024-11-18,Mistral Large 2,Mistral AI,128.57,124.29,130.71,mistral-large-2-nov-2024
 2024-09-17,Qwen2.5-32B,Alibaba,128.53,122.49,130.1,qwen2-5-32b
-2024-05-13,GPT-4o,OpenAI,128.13,125.37,130.73,gpt-4o-may-2024
-2024-07-23,Llama 3.1-405B,Meta AI,127.92,124.98,130.53,llama-3-1-405b
+2024-05-13,GPT-4o,OpenAI,128.14,125.37,130.69,gpt-4o-may-2024
+2024-07-23,Llama 3.1-405B,Meta AI,127.89,124.95,130.53,llama-3-1-405b
 2024-02-15,Gemini 1.5 Pro,Google DeepMind,127.77667684732914,125.4048457742372,136.14635270821287,gemini-1-5-pro-feb-2024
-2025-04-05,Llama 4 Scout,Meta AI,127.75,124.86,130.35,llama-4-scout
-2025-03-12,Gemma 3 27B,Google DeepMind,127.56,124.43,130.41,gemma-3-27b
+2025-04-05,Llama 4 Scout,Meta AI,127.69,124.89,130.18,llama-4-scout
+2025-03-12,Gemma 3 27B,Google DeepMind,127.56,124.46,130.33,gemma-3-27b
 2025-03-17,Mistral Small 3.1,Mistral AI,127.52,122.74,129.15,mistral-small-3-1
-2024-09-19,Qwen2.5-72B,Alibaba,127.23,124.36,129.84,qwen2-5-72b
-2024-08-06,GPT-4o,OpenAI,127.15,124.1,129.89,gpt-4o-aug-2024
+2024-09-19,Qwen2.5-72B,Alibaba,127.19,124.37,129.76,qwen2-5-72b
+2024-08-06,GPT-4o,OpenAI,127.09,124.02,129.83,gpt-4o-aug-2024
 2025-01-30,Mistral Small 3,Mistral AI,127.08,121.21,129.04,mistral-small-3
-2024-09-24,Gemini 1.5 Flash,Google DeepMind,126.98,123.85,129.89,gemini-1-5-flash-sep-2024
-2025-04-14,GPT-4.1 nano,OpenAI,126.79,123.78,129.48,gpt-4-1-nano
-2024-07-24,Mistral Large 2,Mistral AI,126.4,123.14,129.37,mistral-large-2-jul-2024
-2024-12-06,Llama 3.3 70B,Meta AI,126.18,122.99,129.02,llama-3-3-70b
-2024-04-09,GPT-4 Turbo (Apr 2024),OpenAI,125.82,122.49,128.76,gpt-4-turbo-apr-2024
-2024-02-29,Claude 3 Opus,Anthropic,125.59,122.49,128.31,claude-3-opus
-2024-05-14,Gemini 1.5 Pro,Google DeepMind,125.39,122.07,128.34,gemini-1-5-pro-may-2024
-2024-01-25,GPT-4 Turbo (Nov 2023),OpenAI,124.77,121.54,127.71,gpt-4-turbo-nov-2023
-2024-10-22,Claude 3.5 Haiku,Anthropic,124.77,121.46,127.73,claude-3-5-haiku
-2024-07-23,Llama 3.1-70B,Meta AI,124.7,121.42,127.66,llama-3-1-70b
-2024-07-18,GPT-4o mini,OpenAI,123.81,120.46,126.8,gpt-4o-mini
+2024-09-24,Gemini 1.5 Flash,Google DeepMind,127.01,123.93,129.76,gemini-1-5-flash-sep-2024
+2025-04-14,GPT-4.1 nano,OpenAI,126.76,123.71,129.48,gpt-4-1-nano
+2024-07-24,Mistral Large 2,Mistral AI,126.43,123.24,129.34,mistral-large-2-jul-2024
+2024-12-06,Llama 3.3 70B,Meta AI,126.18,123.13,128.89,llama-3-3-70b
+2024-04-09,GPT-4 Turbo (Apr 2024),OpenAI,125.83,122.73,128.72,gpt-4-turbo-apr-2024
+2024-02-29,Claude 3 Opus,Anthropic,125.58,122.68,128.25,claude-3-opus
+2024-05-14,Gemini 1.5 Pro,Google DeepMind,125.39,122.2,128.29,gemini-1-5-pro-may-2024
+2024-10-22,Claude 3.5 Haiku,Anthropic,124.79,121.61,127.69,claude-3-5-haiku
+2024-01-25,GPT-4 Turbo (Nov 2023),OpenAI,124.74,121.38,127.73,gpt-4-turbo-nov-2023
+2024-07-23,Llama 3.1-70B,Meta AI,124.72,121.5,127.65,llama-3-1-70b
 2024-12-03,Amazon Nova Pro,Amazon,123.8,109.54,126.96,amazon-nova-pro
+2024-07-18,GPT-4o mini,OpenAI,123.79,120.62,126.69,gpt-4o-mini
 2025-03-12,Gemma 3 12B,Google DeepMind,123.5,116.88,128.38,gemma-3-12b
-2024-09-24,Llama 3.2 90B,Meta AI,122.92,119.15,126.26,llama-3-2-90b
-2024-06-07,Qwen2-72B,Alibaba,122.35,118.62,125.64,qwen2-72b
-2023-03-14,GPT-4 (Mar 2023),OpenAI,121.61,117.61,125.17,gpt-4-mar-2023
-2024-04-18,Llama 3-70B,Meta AI,121.33,117.54,124.7,llama-3-70b
-2024-05-07,DeepSeek-V2 (MoE-236B),DeepSeek,120.82,114.04,127.59,deepseek-v2-moe-236b-may-2024
-2024-05-23,Gemini 1.5 Flash,Google DeepMind,120.58,116.65,124.14,gemini-1-5-flash-may-2024
-2024-02-26,Mistral Large,Mistral AI,119.97,115.91,123.59,mistral-large
-2023-06-13,GPT-4 (Jun 2023),OpenAI,119.91,116.2,123.25,gpt-4-jun-2023
-2024-02-29,Claude 3 Sonnet,Anthropic,119.66,115.49,123.24,claude-3-sonnet
+2024-09-24,Llama 3.2 90B,Meta AI,122.9,119.11,126.24,llama-3-2-90b
+2024-06-07,Qwen2-72B,Alibaba,122.36,118.6,125.69,qwen2-72b
+2023-03-14,GPT-4 (Mar 2023),OpenAI,121.59,117.75,125.11,gpt-4-mar-2023
+2024-04-18,Llama 3-70B,Meta AI,121.35,117.55,124.83,llama-3-70b
+2024-05-07,DeepSeek-V2 (MoE-236B),DeepSeek,120.78,113.8,127.84,deepseek-v2-moe-236b-may-2024
+2024-05-23,Gemini 1.5 Flash,Google DeepMind,120.6,116.59,124.24,gemini-1-5-flash-may-2024
+2024-02-26,Mistral Large,Mistral AI,119.92,115.64,123.57,mistral-large
+2023-06-13,GPT-4 (Jun 2023),OpenAI,119.91,116.12,123.3,gpt-4-jun-2023
+2024-02-29,Claude 3 Sonnet,Anthropic,119.7,115.7,123.32,claude-3-sonnet
 2023-11-21,Claude 2.1,Anthropic,119.23,112.84,121.96,claude-2-1
 2024-08-30,Command R+,"Cohere,Cohere Labs (formerly Cohere for AI)",119.05,109.82,124.56,command-r
-2024-09-18,Qwen2.5-Coder (32B),Alibaba,118.73,109.52,127.83,qwen2-5-coder-32b
-2024-04-17,Mixtral 8x22B,Mistral AI,118.71,114.5,122.52,mixtral-8x22b
-2024-06-24,Gemma 2 27B,Google DeepMind,118.64,114.2,122.36,gemma-2-27b
+2024-04-17,Mixtral 8x22B,Mistral AI,118.74,114.49,122.43,mixtral-8x22b
+2024-06-24,Gemma 2 27B,Google DeepMind,118.66,114.47,122.36,gemma-2-27b
+2024-09-18,Qwen2.5-Coder (32B),Alibaba,118.64,109.55,127.6,qwen2-5-coder-32b
 2024-09-19,Qwen2.5-7B,Alibaba,118.46,110.57,121.24,qwen2-5-7b
 2024-10-16,Ministral 3B,Mistral AI,117.97,106.07,121.56,ministral-3b
-2024-03-07,Claude 3 Haiku,Anthropic,117.8,113.5,121.55,claude-3-haiku
+2024-03-07,Claude 3 Haiku,Anthropic,117.79,113.64,121.55,claude-3-haiku
 2023-11-22,Yi-34B,01.AI,117.32,109.58,120.38,yi-34b
-2023-07-11,Claude 2,Anthropic,117.17,112.8,121.19,claude-2
+2023-07-11,Claude 2,Anthropic,117.23,112.84,121.08,claude-2
 2023-12-13,Gemini 1.0 Pro,Google DeepMind,117.06,110.52,119.86,gemini-1-0-pro
-2024-04-23,phi-3-small 7.4B,Microsoft,116.3,110.5,121.86,phi-3-small-7-4b
+2024-04-23,phi-3-small 7.4B,Microsoft,116.33,110.64,121.79,phi-3-small-7-4b
 2025-03-12,Gemma 3 4B,Google DeepMind,115.8,97.87,123.78,gemma-3-4b
-2024-04-23,phi-3-medium 14B,Microsoft,114.07,109.18,118.52,phi-3-medium-14b
-,Claude Instant,Anthropic,114.03,107.0,120.33,claude-instant
-2024-07-18,Mistral NeMo,Mistral AI,113.87,108.58,118.38,mistral-nemo
-2023-12-11,Mixtral 8x7B,Mistral AI,113.19,108.12,117.55,mixtral-8x7b
-2024-01-25,GPT-3.5 Turbo,OpenAI,112.88,107.85,117.31,gpt-3-5-turbo-jan-2024
-2023-11-06,GPT-3.5 Turbo,OpenAI,112.67,107.35,117.2,gpt-3-5-turbo-nov-2023
-2024-06-24,Gemma 2 9B,Google DeepMind,112.42,106.76,117.34,gemma-2-9b
-2024-07-23,Llama 3.1-8B,Meta AI,110.9,105.08,115.88,llama-3-1-8b
+2024-04-23,phi-3-medium 14B,Microsoft,114.18,109.22,118.62,phi-3-medium-14b
+2023-08-09,Claude Instant,Anthropic,114.08,107.26,120.23,claude-instant
+2024-07-18,Mistral NeMo,Mistral AI,113.85,108.56,118.54,mistral-nemo
+2023-12-11,Mixtral 8x7B,Mistral AI,113.27,108.23,117.63,mixtral-8x7b
+2024-01-25,GPT-3.5 Turbo,OpenAI,112.94,107.9,117.41,gpt-3-5-turbo-jan-2024
+2023-11-06,GPT-3.5 Turbo,OpenAI,112.73,107.52,117.34,gpt-3-5-turbo-nov-2023
+2024-06-24,Gemma 2 9B,Google DeepMind,112.46,106.83,117.29,gemma-2-9b
+2024-07-23,Llama 3.1-8B,Meta AI,110.95,105.33,115.89,llama-3-1-8b
+2024-04-23,phi-3-mini 3.8B,Microsoft,110.55,104.09,116.29,phi-3-mini-3-8b
 2023-11-29,DeepSeek LLM 67B,DeepSeek,110.47,94.99,117.25,deepseek-llm-67b
-2024-04-23,phi-3-mini 3.8B,Microsoft,110.45,104.04,116.07,phi-3-mini-3-8b
-2023-07-20,Stable Beluga 2,Stability AI,109.4,101.98,116.11,stable-beluga-2
-2024-04-18,Llama 3-8B,Meta AI,109.12,103.42,113.98,llama-3-8b
+2023-07-20,Stable Beluga 2,Stability AI,109.59,102.07,116.37,stable-beluga-2
+2024-04-18,Llama 3-8B,Meta AI,109.2,103.72,114.18,llama-3-8b
 2024-05-27,Mistral 7B,Mistral AI,108.95,98.49,112.68,mistral-7b-v0-3
-2024-09-18,Qwen2.5-Coder (7B),Alibaba,107.42,97.72,116.06,qwen2-5-coder-7b
-2023-09-06,Falcon-180B,Technology Innovation Institute,107.04,98.16,115.46,falcon-180b
-2023-06-13,GPT-3.5 Turbo,OpenAI,105.98,97.58,113.37,gpt-3-5-turbo-jun-2023
-2023-07-18,Llama 2-70B,Meta AI,105.73,99.7,111.04,llama-2-70b
-2024-02-21,Gemma 7B,Google DeepMind,103.15,95.41,109.71,gemma-7b
-2023-09-27,Mistral 7B,Mistral AI,102.72,94.94,109.11,mistral-7b-v0-1
+2024-09-18,Qwen2.5-Coder (7B),Alibaba,107.8,98.84,115.98,qwen2-5-coder-7b
+2023-09-06,Falcon-180B,Technology Innovation Institute,107.17,98.69,115.32,falcon-180b
+2023-06-13,GPT-3.5 Turbo,OpenAI,106.07,97.81,113.61,gpt-3-5-turbo-jun-2023
+2023-07-18,Llama 2-70B,Meta AI,105.81,99.73,111.28,llama-2-70b
+2024-02-21,Gemma 7B,Google DeepMind,103.32,95.37,110.09,gemma-7b
+2023-09-27,Mistral 7B,Mistral AI,102.95,95.35,109.62,mistral-7b-v0-1
 2024-09-24,Llama 3.2 1B,Meta AI,102.04,90.32,115.01,llama-3-2-1b
-2023-09-28,Qwen-14B,Alibaba,101.76,93.15,109.32,qwen-14b
-2023-02-24,LLaMA-65B,Meta AI,101.51,93.23,108.89,llama-65b
-2024-05-09,Falcon 2 11B,Technology Innovation Institute,99.24,88.36,108.96,falcon-2-11b
-2024-02-26,Nemotron-4 15B,Nvidia,99.14,89.97,107.02,nemotron-4-15b
+2023-09-28,Qwen-14B,Alibaba,101.93,93.12,109.53,qwen-14b
+2023-02-24,LLaMA-65B,Meta AI,101.68,93.11,109.03,llama-65b
+2024-05-09,Falcon 2 11B,Technology Innovation Institute,99.51,88.54,109.23,falcon-2-11b
+2024-02-26,Nemotron-4 15B,Nvidia,99.49,90.22,107.56,nemotron-4-15b
 2023-07-18,Llama 2-7B,Meta AI,99.06,86.79,105.6,llama-2-7b
-2023-02-24,LLaMA-33B,Meta AI,96.51,87.42,104.47,llama-33b
-2023-07-18,Llama 2-13B,Meta AI,96.48,87.39,104.24,llama-2-13b
-2023-12-12,Phi-2,Microsoft,96.21,86.86,104.25,phi-2
-2024-02-20,StarCoder 2 15B,"Hugging Face,ServiceNow,Nvidia,BigCode",96.09,84.04,105.97,starcoder-2-15b
-2023-11-02,Yi 6B,01.AI,94.27,84.08,103.19,yi-6b
-2023-07-18,Llama 2-34B,Meta AI,93.89,83.8,102.57,llama-2-34b
-2023-09-06,Baichuan2-13B,Baichuan,91.75,80.78,100.92,baichuan2-13b
-2023-03-15,Falcon-40B,Technology Innovation Institute,90.67,79.95,99.95,falcon-40b
+2023-02-24,LLaMA-33B,Meta AI,96.86,87.54,104.99,llama-33b
+2023-07-18,Llama 2-13B,Meta AI,96.76,87.77,104.54,llama-2-13b
+2023-12-12,Phi-2,Microsoft,96.58,86.83,104.87,phi-2
+2024-02-20,StarCoder 2 15B,"Hugging Face,ServiceNow,Nvidia,BigCode",96.48,85.13,106.35,starcoder-2-15b
+2023-11-02,Yi 6B,01.AI,94.65,84.32,103.49,yi-6b
+2023-07-18,Llama 2-34B,Meta AI,94.21,84.01,102.84,llama-2-34b
+2023-09-06,Baichuan2-13B,Baichuan,92.17,81.31,101.19,baichuan2-13b
+2023-03-15,Falcon-40B,Technology Innovation Institute,91.11,80.3,100.36,falcon-40b
 2023-06-01,Baichuan1-7B,Baichuan,90.4,78.74,99.31,baichuan1-7b
-2023-09-28,Qwen-7B,Alibaba,89.14,77.89,98.74,qwen-7b
-2024-09-18,Qwen2.5-Coder (1.5B),Alibaba,89.12,76.04,100.07,qwen2-5-coder-1-5b
-2023-02-24,LLaMA-13B,Meta AI,85.23,73.38,95.44,llama-13b
-2023-06-22,MPT-30B,MosaicML,85.19,73.29,95.33,mpt-30b
-2023-09-20,Baichuan 2-7B,Baichuan,83.6,70.51,94.45,baichuan-2-7b
-2024-11-29,INTELLECT-1,"Prime Intellect,Hugging Face,Arcee AI",83.35,70.76,94.04,intellect-1
-2023-02-24,LLaMA-7B,Meta AI,77.28,63.43,88.9,llama-7b
-2023-11-02,DeepSeek Coder 33B,"DeepSeek,Peking University",76.3,60.39,89.54,deepseek-coder-33b
-2024-02-21,Gemma 2B,Google DeepMind,75.71,61.05,87.59,gemma-2b
-2023-05-05,MPT-7B,MosaicML,73.39,58.17,86.19,mpt-7b
-2023-04-24,Falcon-7B,Technology Innovation Institute,73.09,58.18,85.44,falcon-7b
-2024-02-20,StarCoder 2 7B,"Hugging Face,ServiceNow,Nvidia,BigCode",72.4,54.87,86.59,starcoder-2-7b
-2023-06-27,XGen-7B,Salesforce,70.29,54.26,84.19,xgen-7b
-2023-09-11,Phi-1.5,Microsoft,68.37,50.54,82.89,phi-1-5
-2023-11-02,DeepSeek Coder 6.7B,"DeepSeek,Peking University",67.45,49.15,82.16,deepseek-coder-6-7b
-2024-02-22,StarCoder 2 3B,"Hugging Face,ServiceNow,Nvidia,BigCode",66.64,47.86,81.65,starcoder-2-3b
+2024-09-18,Qwen2.5-Coder (1.5B),Alibaba,89.58,76.66,100.6,qwen2-5-coder-1-5b
+2023-09-28,Qwen-7B,Alibaba,89.41,78.02,98.89,qwen-7b
+2023-02-24,LLaMA-13B,Meta AI,85.76,73.92,96.01,llama-13b
+2023-06-22,MPT-30B,MosaicML,85.7,73.44,95.88,mpt-30b
+2023-09-20,Baichuan 2-7B,Baichuan,84.05,70.94,94.93,baichuan-2-7b
+2024-11-29,INTELLECT-1,"Prime Intellect,Hugging Face,Arcee AI",83.79,70.83,94.59,intellect-1
+2023-02-24,LLaMA-7B,Meta AI,77.9,63.63,89.84,llama-7b
+2023-11-02,DeepSeek Coder 33B,"DeepSeek,Peking University",76.82,60.76,90.01,deepseek-coder-33b
+2024-02-21,Gemma 2B,Google DeepMind,76.36,62.13,88.08,gemma-2b
+2023-05-05,MPT-7B,MosaicML,74.12,59.49,86.63,mpt-7b
+2023-04-24,Falcon-7B,Technology Innovation Institute,73.82,58.52,86.6,falcon-7b
+2024-02-20,StarCoder 2 7B,"Hugging Face,ServiceNow,Nvidia,BigCode",73.1,55.87,87.38,starcoder-2-7b
+2023-06-27,XGen-7B,Salesforce,70.95,54.13,84.87,xgen-7b
+2023-09-11,Phi-1.5,Microsoft,68.97,51.43,83.77,phi-1-5
+2023-11-02,DeepSeek Coder 6.7B,"DeepSeek,Peking University",68.08,49.44,82.78,deepseek-coder-6-7b
+2024-02-22,StarCoder 2 3B,"Hugging Face,ServiceNow,Nvidia,BigCode",67.24,47.43,83.06,starcoder-2-3b
 2023-11-02,DeepSeek Coder 1.3B,"DeepSeek,Peking University",63.13,46.6,77.81,deepseek-coder-1-3b
-2023-04-11,Dolly 2.0-12b,Databricks,55.52,34.51,72.61,dolly-2-0-12b
-2023-03-20,Cerebras-GPT-13B,Cerebras Systems,48.88,26.25,67.1,cerebras-gpt-13b
+2023-04-11,Dolly 2.0-12b,Databricks,56.37,35.39,74.07,dolly-2-0-12b
+2023-03-20,Cerebras-GPT-13B,Cerebras Systems,49.94,27.37,68.41,cerebras-gpt-13b
