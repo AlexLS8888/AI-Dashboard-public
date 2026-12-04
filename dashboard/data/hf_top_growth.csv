@@ -1,21 +1,21 @@
 date,model_id,company,pipeline_tag,downloads_30d,likes,like_ratio,growth_7d,velocity
-2026-12-03,sentence-transformers/all-MiniLM-L6-v2,Sentence Transformers,sentence-similarity,156551592,5853,0.0,,90179.5
-2026-12-03,argmaxinc/whisperkit-coreml,Community,automatic-speech-recognition,106335267,217,0.0,,105491.3
-2026-12-03,autogluon/chronos-2,Amazon,time-series-forecasting,80600215,38,0.0,,190995.8
-2026-12-03,cross-encoder/ms-marco-MiniLM-L6-v2,Sentence Transformers,text-ranking,51689216,327,0.0,,29774.9
-2026-12-03,BAAI/bge-small-en-v1.5,BAAI,feature-extraction,41698530,573,0.0,,35427.8
-2026-12-03,BAAI/bge-m3,BAAI,sentence-similarity,37635195,3654,0.0001,,36187.7
-2026-12-03,Comfy-Org/MiniMax-H3,Community,unknown,32232963,2707,0.0001,,257863.7
-2026-12-03,google-bert/bert-base-uncased,Google,fill-mask,32002728,2838,0.0001,,18434.8
-2026-12-03,openai-community/gpt2,OpenAI,text-generation,30690053,3776,0.0001,,17678.6
-2026-12-03,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,Sentence Transformers,sentence-similarity,24236070,1398,0.0001,,13960.9
-2026-12-03,microsoft/Florence-2-base,Microsoft,image-text-to-text,21332930,420,0.0,,23703.3
-2026-12-03,sentence-transformers/all-mpnet-base-v2,Sentence Transformers,sentence-similarity,17654256,1322,0.0001,,10169.5
-2026-12-03,Qwen/Qwen3-4B-Instruct-2507,Alibaba,text-generation,16901693,1055,0.0001,,34920.9
-2026-12-03,openai/clip-vit-base-patch32,OpenAI,zero-shot-image-classification,16423506,1053,0.0001,,9460.5
-2026-12-03,google-t5/t5-small,Google,translation,15819356,630,0.0,,9112.5
-2026-12-03,jonatasgrosman/wav2vec2-large-xlsr-53-japanese,Community,automatic-speech-recognition,15718627,66,0.0,,9054.5
-2026-12-03,BAAI/bge-large-en-v1.5,BAAI,feature-extraction,15326433,698,0.0,,13021.6
-2026-12-03,BAAI/bge-reranker-v2-m3,BAAI,text-classification,14108645,1230,0.0001,,14222.4
-2026-12-03,hexgrad/Kokoro-82M,Community,text-to-speech,13923369,7394,0.0005,,19721.5
-2026-12-03,Qwen/Qwen3-14B,Alibaba,text-generation,13292108,548,0.0,,22760.5
+2026-12-04,sentence-transformers/all-MiniLM-L6-v2,Sentence Transformers,sentence-similarity,155447930,5857,0.0,,89492.2
+2026-12-04,argmaxinc/whisperkit-coreml,Community,automatic-speech-recognition,105830946,217,0.0,,104887.0
+2026-12-04,autogluon/chronos-2,Amazon,time-series-forecasting,84461173,39,0.0,,199671.8
+2026-12-04,cross-encoder/ms-marco-MiniLM-L6-v2,Sentence Transformers,text-ranking,51553117,328,0.0,,29679.4
+2026-12-04,BAAI/bge-small-en-v1.5,BAAI,feature-extraction,41438035,575,0.0,,35176.6
+2026-12-04,BAAI/bge-m3,BAAI,sentence-similarity,37581329,3660,0.0001,,36101.2
+2026-12-04,Comfy-Org/MiniMax-H3,Community,unknown,32212799,2747,0.0001,,255657.1
+2026-12-04,google-bert/bert-base-uncased,Google,fill-mask,31748559,2839,0.0001,,18277.8
+2026-12-04,openai-community/gpt2,OpenAI,text-generation,30883591,3780,0.0001,,17779.8
+2026-12-04,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,Sentence Transformers,sentence-similarity,24048949,1399,0.0001,,13845.1
+2026-12-04,microsoft/Florence-2-base,Microsoft,image-text-to-text,20748420,421,0.0,,23028.2
+2026-12-04,sentence-transformers/all-mpnet-base-v2,Sentence Transformers,sentence-similarity,17624235,1322,0.0001,,10146.4
+2026-12-04,Qwen/Qwen3-4B-Instruct-2507,Alibaba,text-generation,17200741,1058,0.0001,,35465.4
+2026-12-04,openai/clip-vit-base-patch32,OpenAI,zero-shot-image-classification,16371376,1054,0.0001,,9425.1
+2026-12-04,jonatasgrosman/wav2vec2-large-xlsr-53-japanese,Community,automatic-speech-recognition,15784111,66,0.0,,9087.0
+2026-12-04,google-t5/t5-small,Google,translation,15664245,631,0.0,,9018.0
+2026-12-04,BAAI/bge-large-en-v1.5,BAAI,feature-extraction,15305062,698,0.0,,12992.4
+2026-12-04,BAAI/bge-reranker-v2-m3,BAAI,text-classification,13939226,1233,0.0001,,14037.5
+2026-12-04,hexgrad/Kokoro-82M,Community,text-to-speech,13923369,7399,0.0005,,19693.6
+2026-12-04,deepseek-ai/DeepSeek-V3.2,DeepSeek,text-generation,13545816,1521,0.0001,,36909.6
