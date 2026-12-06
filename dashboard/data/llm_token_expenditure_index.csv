@@ -95,4 +95,5 @@ date,llm_token_usd_per_m,llm_token_change_7d_pct,llm_token_trend,open_llm_usd_pe
 2026-12-01,0.602,,,0.3082,,,2.4466,,,chart_point
 2026-12-02,0.61,-0.1,down,0.32,-4.8,down,2.48,12.6,up,observed
 2026-12-03,0.64,6.5,up,0.3,-7.4,down,2.51,14.7,up,observed
-2026-12-04,,,,,,,2.55,16.0,up,observed
+2026-12-04,0.6825,,,0.3167,,,2.55,16.0,up,observed
+2026-12-05,0.73,24.7,up,0.35,10.1,up,2.56,16.2,up,observed
