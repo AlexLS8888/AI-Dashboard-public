@@ -1,46 +1,46 @@
 month,frontier_eci,frontier_org,frontier_model
-2023-02,101.68,Meta AI,LLaMA-65B
-2023-03,121.59,OpenAI,GPT-4 (Mar 2023)
-2023-04,73.82,Technology Innovation Institute,Falcon-7B
-2023-05,91.11,Technology Innovation Institute,Falcon-40B
-2023-06,119.91,OpenAI,GPT-4 (Jun 2023)
-2023-07,117.23,Anthropic,Claude 2
-2023-08,114.08,Anthropic,Claude Instant
+2023-02,101.9,Meta AI,LLaMA-65B
+2023-03,121.63,OpenAI,GPT-4 (Mar 2023)
+2023-04,74.1,Technology Innovation Institute,Falcon-7B
+2023-05,91.31,Technology Innovation Institute,Falcon-40B
+2023-06,119.92,OpenAI,GPT-4 (Jun 2023)
+2023-07,117.32,Anthropic,Claude 2
+2023-08,114.22,Anthropic,Claude Instant
 2023-09,108.95,Mistral AI,Mistral 7B
-2023-11,124.74,OpenAI,GPT-4 Turbo (Nov 2023)
+2023-11,124.8,OpenAI,GPT-4 Turbo (Nov 2023)
 2023-12,117.06,Google DeepMind,Gemini 1.0 Pro
-2024-01,124.74,OpenAI,GPT-4 Turbo (Nov 2023)
+2024-01,124.8,OpenAI,GPT-4 Turbo (Nov 2023)
 2024-02,127.77667684732914,Google DeepMind,Gemini 1.5 Pro
-2024-03,117.79,Anthropic,Claude 3 Haiku
-2024-04,125.83,OpenAI,GPT-4 Turbo (Apr 2024)
-2024-05,128.14,OpenAI,GPT-4o
+2024-03,117.86,Anthropic,Claude 3 Haiku
+2024-04,125.91,OpenAI,GPT-4 Turbo (Apr 2024)
+2024-05,128.11,OpenAI,GPT-4o
 2024-06,130.0,Anthropic,Claude 3.5 Sonnet
-2024-07,127.89,Meta AI,Llama 3.1-405B
-2024-08,127.09,OpenAI,GPT-4o
+2024-07,127.92,Meta AI,Llama 3.1-405B
+2024-08,127.18,OpenAI,GPT-4o
 2024-09,135.27,OpenAI,o1-mini
-2024-10,133.33,Anthropic,Claude 3.5 Sonnet (October 2024)
-2024-11,128.76,OpenAI,GPT-4o
-2024-12,141.18,OpenAI,o1
-2025-01,140.67,OpenAI,o3-mini
-2025-02,141.02,Anthropic,Claude 3.7 Sonnet
-2025-03,143.97,Google DeepMind,Gemini 2.5 Pro (Mar 2025)
-2025-04,147.06,OpenAI,o3
-2025-05,142.86,Anthropic,Claude Opus 4
-2025-06,147.46,OpenAI,o3-pro
-2025-07,146.97,xAI,Grok 4
+2024-10,133.28,Anthropic,Claude 3.5 Sonnet (October 2024)
+2024-11,128.75,OpenAI,GPT-4o
+2024-12,141.17,OpenAI,o1
+2025-01,140.69,OpenAI,o3-mini
+2025-02,140.99,Anthropic,Claude 3.7 Sonnet
+2025-03,143.95,Google DeepMind,Gemini 2.5 Pro (Mar 2025)
+2025-04,147.03,OpenAI,o3
+2025-05,142.76,Anthropic,Claude Opus 4
+2025-06,147.43,OpenAI,o3-pro
+2025-07,146.89,xAI,Grok 4
 2025-08,150.0,OpenAI,GPT-5
-2025-09,147.59,Anthropic,Claude Sonnet 4.5
-2025-10,151.29,OpenAI,GPT-5 Pro
-2025-11,153.03,Google DeepMind,Gemini 3 Pro
-2025-12,157.36,OpenAI,GPT-5.2 Pro
-2026-01,148.79,Moonshot,Kimi K2.5
+2025-09,147.53,Anthropic,Claude Sonnet 4.5
+2025-10,151.33,OpenAI,GPT-5 Pro
+2025-11,152.99,Google DeepMind,Gemini 3 Pro
+2025-12,157.33,OpenAI,GPT-5.2 Pro
+2026-01,148.77,Moonshot,Kimi K2.5
 2026-02,157.09,OpenAI,GPT-5.3 Codex
-2026-03,160.3,OpenAI,GPT-5.4 Pro
-2026-04,162.78,OpenAI,GPT-5.5 Pro
-2026-05,159.87,Anthropic,Claude Opus 4.8
-2026-06,164.12,Anthropic,Claude Fable 5
-2026-07,164.63,Anthropic,Claude Opus 5
-2026-08,158.39,Google DeepMind,Gemini 3.7 Flash
-2026-09,169.09,OpenAI,GPT-6 Astra
-2026-10,167.35,OpenAI,GPT-6.1 Terra
-2026-11,173.16,Anthropic,Claude Fable 5.2
+2026-03,160.19,OpenAI,GPT-5.4 Pro
+2026-04,162.69,OpenAI,GPT-5.5 Pro
+2026-05,159.71,Anthropic,Claude Opus 4.8
+2026-06,163.93,Anthropic,Claude Fable 5
+2026-07,164.41,Anthropic,Claude Opus 5
+2026-08,158.21,Google DeepMind,Gemini 3.7 Flash
+2026-09,168.87,OpenAI,GPT-6 Astra
+2026-10,167.13,OpenAI,GPT-6.1 Terra
+2026-11,172.87,Anthropic,Claude Fable 5.2
