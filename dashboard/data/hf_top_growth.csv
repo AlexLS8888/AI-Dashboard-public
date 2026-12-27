@@ -1,21 +1,21 @@
 date,model_id,company,pipeline_tag,downloads_30d,likes,like_ratio,growth_7d,velocity
-2026-12-26,timm/tf_efficientnetv2_s.in21k_ft_in1k,Hugging Face,image-classification,8941596,12,0.0,0.4728,6070.3
-2026-12-26,turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF,Community,text-generation,5351912,22,0.0,0.4139,92274.3
-2026-12-26,SC117/Qwen4-35B-A3B-abliterated-UD-GGUF,Community,image-text-to-text,11516015,1929,0.0002,0.3105,548381.7
-2026-12-26,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,Community,image-text-to-text,19472717,5019,0.0003,0.2785,927272.2
-2026-12-26,Comfy-Org/Wan-2.2,Community,image-to-video,21766220,1129,0.0001,0.2667,42182.6
-2026-12-26,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,Community,image-text-to-text,7453998,2797,0.0004,0.2341,372699.9
-2026-12-26,0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF,Community,text-generation,6138616,1086,0.0002,0.2069,46155.0
-2026-12-26,unsloth/Qwen4-35B-A3B-GGUF,Unsloth,image-text-to-text,45416287,4834,0.0001,0.2066,2064376.7
-2026-12-26,jesdga/Qwen4-35B-A3B-Basalt,Community,unknown,5733726,1222,0.0002,0.185,273034.6
-2026-12-26,Comfy-Org/Wan-2.1,Community,unknown,8220455,1065,0.0001,0.1757,12306.1
-2026-12-26,openai/whisper-small,OpenAI,automatic-speech-recognition,6553487,654,0.0001,0.1755,4225.3
-2026-12-26,Comfy-Org/Z-Image-Turbo,Community,unknown,19731792,1110,0.0001,0.1746,50080.7
-2026-12-26,FacebookAI/xlm-roberta-base,Meta,fill-mask,9618452,902,0.0001,0.1551,5468.1
-2026-12-26,Systran/faster-whisper-small,Community,automatic-speech-recognition,12080640,105,0.0,0.1492,10709.8
-2026-12-26,Xenova/all-MiniLM-L6-v2,Community,feature-extraction,8141978,181,0.0,0.1461,6108.0
-2026-12-26,Comfy-Org/Krea-2,Community,text-to-image,7336570,990,0.0001,0.1368,38211.3
-2026-12-26,OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF,Community,image-text-to-text,9059890,721,0.0001,0.1313,431423.3
-2026-12-26,Comfy-Org/MOSS-Image,Community,unknown,5520921,810,0.0001,0.1223,78870.3
-2026-12-26,Comfy-Org/Qwen-Image-2.1,Community,text-to-image,11231046,1418,0.0001,0.1172,111198.5
-2026-12-26,Alibaba-NLP/gte-large-en-v1.5,Alibaba,sentence-similarity,4293004,248,0.0001,0.1089,4385.1
+2026-12-27,bartowski/TheDrummer_Artemis-31B-v1.2-GGUF,LM Studio,any-to-any,5684366,55,0.0,0.4999,61786.6
+2026-12-27,timm/tf_efficientnetv2_s.in21k_ft_in1k,Hugging Face,image-classification,9451924,12,0.0,0.4537,6412.4
+2026-12-27,turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF,Community,text-generation,5570637,25,0.0,0.3889,94417.6
+2026-12-27,SC117/Qwen4-35B-A3B-abliterated-UD-GGUF,Community,image-text-to-text,11855223,2003,0.0002,0.2821,538873.8
+2026-12-27,Comfy-Org/Wan-2.2,Community,image-to-video,22684948,1137,0.0001,0.2766,43878.0
+2026-12-27,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,Community,image-text-to-text,19971665,5085,0.0003,0.2558,907803.0
+2026-12-27,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,Community,image-text-to-text,7684527,2844,0.0004,0.2358,365929.9
+2026-12-27,unsloth/Qwen4-35B-A3B-GGUF,Unsloth,image-text-to-text,46486217,4900,0.0001,0.1958,2021139.9
+2026-12-27,Comfy-Org/Qwen-Image,Community,unknown,4520233,561,0.0001,0.1898,8898.1
+2026-12-27,jesdga/Qwen4-35B-A3B-Basalt,Community,unknown,5900735,1256,0.0002,0.1852,268215.2
+2026-12-27,Comfy-Org/Wan-2.1,Community,unknown,8439236,1069,0.0001,0.184,12614.7
+2026-12-27,openai/whisper-small,OpenAI,automatic-speech-recognition,6623440,655,0.0001,0.1739,4267.7
+2026-12-27,Comfy-Org/Z-Image-Turbo,Community,unknown,20168305,1110,0.0001,0.1728,51059.0
+2026-12-27,Comfy-Org/Krea-2,Community,text-to-image,7636035,993,0.0001,0.1705,39564.9
+2026-12-27,FacebookAI/xlm-roberta-base,Meta,fill-mask,9847045,902,0.0001,0.1683,5594.9
+2026-12-27,Systran/faster-whisper-small,Community,automatic-speech-recognition,12300256,104,0.0,0.1483,10894.8
+2026-12-27,Comfy-Org/MOSS-Image,Community,unknown,5678165,814,0.0001,0.1421,79974.2
+2026-12-27,0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF,Community,text-generation,6262598,1091,0.0002,0.1387,46735.8
+2026-12-27,Comfy-Org/Qwen-Image-2.1,Community,text-to-image,11494467,1424,0.0001,0.1228,112690.9
+2026-12-27,OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF,Community,image-text-to-text,9148187,724,0.0001,0.117,415826.7
