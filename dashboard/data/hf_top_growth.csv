@@ -1,21 +1,21 @@
 date,model_id,company,pipeline_tag,downloads_30d,likes,like_ratio,growth_7d,velocity
-2026-12-29,timm/tf_efficientnetv2_s.in21k_ft_in1k,Hugging Face,image-classification,10470159,22,0.0,0.4386,7093.6
-2026-12-29,bartowski/TheDrummer_Artemis-31B-v1.2-GGUF,LM Studio,any-to-any,6196060,66,0.0,0.4321,65915.5
-2026-12-29,facebook/wav2vec2-base,Meta,unknown,5705830,160,0.0,0.3857,3238.3
-2026-12-29,turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF,Community,text-generation,5991357,46,0.0,0.3413,98219.0
-2026-12-29,Comfy-Org/Wan-2.2,Community,image-to-video,24400962,1160,0.0,0.2865,47015.3
-2026-12-29,SC117/Qwen4-35B-A3B-abliterated-UD-GGUF,Community,image-text-to-text,12648693,2182,0.0002,0.2536,527028.9
-2026-12-29,Comfy-Org/Qwen-Image,Community,unknown,4933014,575,0.0001,0.2491,9672.6
-2026-12-29,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,Community,image-text-to-text,21114061,5295,0.0003,0.2381,879752.5
-2026-12-29,Comfy-Org/Krea-2,Community,text-to-image,8259346,1010,0.0001,0.2326,42355.6
-2026-12-29,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,Community,image-text-to-text,8096410,2950,0.0004,0.2253,352017.8
-2026-12-29,FacebookAI/xlm-roberta-base,Meta,fill-mask,10447469,913,0.0001,0.2203,5929.3
-2026-12-29,unsloth/Qwen4-35B-A3B-GGUF,Unsloth,image-text-to-text,48935010,5160,0.0001,0.1888,1957400.4
-2026-12-29,Comfy-Org/Wan-2.1,Community,unknown,8879923,1086,0.0001,0.1836,13233.9
-2026-12-29,jesdga/Qwen4-35B-A3B-Basalt,Community,unknown,6176662,1354,0.0002,0.1741,257360.9
-2026-12-29,openai/whisper-small,OpenAI,automatic-speech-recognition,6599527,671,0.0001,0.1668,4246.8
-2026-12-29,Comfy-Org/Z-Image-Turbo,Community,unknown,20983013,1124,0.0001,0.1615,52853.9
-2026-12-29,Comfy-Org/MOSS-Image,Community,unknown,5952672,835,0.0001,0.1587,81543.5
-2026-12-29,Systran/faster-whisper-small,Community,automatic-speech-recognition,12880127,117,0.0,0.1462,11388.3
-2026-12-29,0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF,Community,text-generation,6462401,1119,0.0002,0.1403,47517.7
-2026-12-29,Comfy-Org/Qwen-Image-2.1,Community,text-to-image,11902892,1442,0.0001,0.1266,114450.9
+2026-12-30,timm/tf_efficientnetv2_s.in21k_ft_in1k,Hugging Face,image-classification,10984571,22,0.0,0.4564,7437.1
+2026-12-30,facebook/wav2vec2-base,Meta,unknown,5955274,160,0.0,0.4014,3377.9
+2026-12-30,bartowski/TheDrummer_Artemis-31B-v1.2-GGUF,LM Studio,any-to-any,6431903,68,0.0,0.4008,67704.2
+2026-12-30,turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF,Community,text-generation,6196272,46,0.0,0.3183,99939.9
+2026-12-30,Comfy-Org/Wan-2.2,Community,image-to-video,25171960,1162,0.0,0.2799,48407.6
+2026-12-30,Comfy-Org/Qwen-Image,Community,unknown,5118346,579,0.0001,0.2768,10016.3
+2026-12-30,SC117/Qwen4-35B-A3B-abliterated-UD-GGUF,Community,image-text-to-text,13229152,2259,0.0002,0.2633,529166.1
+2026-12-30,Comfy-Org/Krea-2,Community,text-to-image,8533372,1011,0.0001,0.2548,43537.6
+2026-12-30,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,Community,image-text-to-text,8377118,2991,0.0004,0.2228,349046.6
+2026-12-30,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,Community,image-text-to-text,21597927,5396,0.0003,0.2196,863917.1
+2026-12-30,FacebookAI/xlm-roberta-base,Meta,fill-mask,10611145,913,0.0001,0.2046,6018.8
+2026-12-30,unsloth/Qwen4-35B-A3B-GGUF,Unsloth,image-text-to-text,50615288,5307,0.0001,0.1968,1946741.8
+2026-12-30,Comfy-Org/Wan-2.1,Community,unknown,9066489,1085,0.0001,0.1914,13491.8
+2026-12-30,Comfy-Org/MOSS-Image,Community,unknown,6055283,842,0.0001,0.1745,81828.1
+2026-12-30,jesdga/Qwen4-35B-A3B-Basalt,Community,unknown,6295536,1383,0.0002,0.171,251821.4
+2026-12-30,openai/whisper-small,OpenAI,automatic-speech-recognition,6578293,673,0.0001,0.1572,4230.4
+2026-12-30,Comfy-Org/Z-Image-Turbo,Community,unknown,21327932,1127,0.0001,0.1502,53587.8
+2026-12-30,Systran/faster-whisper-small,Community,automatic-speech-recognition,13100497,116,0.0,0.1409,11572.9
+2026-12-30,0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF,Community,text-generation,6576103,1127,0.0002,0.1343,48000.8
+2026-12-30,Comfy-Org/Qwen-Image-2.1,Community,text-to-image,12098686,1445,0.0001,0.1295,115225.6
