@@ -1,4 +1,104 @@
 date,model_id,company,pipeline_tag,downloads_30d,like_ratio,growth_7d,market_share,velocity
+2027-01-01,sentence-transformers/all-MiniLM-L6-v2,Sentence Transformers,sentence-similarity,126215857,0.0,-0.0764,0.093253,71510.4
+2027-01-01,autogluon/chronos-2,Amazon,time-series-forecasting,120156880,0.0,-0.0664,0.088777,266423.2
+2027-01-01,argmaxinc/whisperkit-coreml,Community,automatic-speech-recognition,100748776,0.0,-0.0202,0.074437,97154.1
+2027-01-01,unsloth/Qwen4-35B-A3B-GGUF,Unsloth,image-text-to-text,53237403,0.0001,0.198,0.039334,1901335.8
+2027-01-01,cross-encoder/ms-marco-MiniLM-L6-v2,Sentence Transformers,text-ranking,42946827,0.0,-0.0734,0.031731,24332.5
+2027-01-01,Comfy-Org/MiniMax-H3,Community,unknown,40794341,0.0001,0.0656,0.030141,264898.3
+2027-01-01,BAAI/bge-small-en-v1.5,BAAI,feature-extraction,34085052,0.0,-0.064,0.025183,28262.9
+2027-01-01,google-bert/bert-base-uncased,Google,fill-mask,28317428,0.0001,0.018,0.020922,16043.9
+2027-01-01,Comfy-Org/Wan-2.2,Community,image-to-video,26326132,0.0,0.2475,0.019451,50433.2
+2027-01-01,openai-community/gpt2,OpenAI,text-generation,23854738,0.0002,-0.1103,0.017625,13515.4
+2027-01-01,BAAI/bge-m3,BAAI,sentence-similarity,22777817,0.0002,-0.1827,0.016829,21307.6
+2027-01-01,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,Community,image-text-to-text,22673218,0.0002,0.1984,0.016752,839748.8
+2027-01-01,ego-ai/Gemma-4-31B-Persona-Voice-GGUF,Community,text-generation,22583183,0.0,,0.016685,1075389.7
+2027-01-01,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,Sentence Transformers,sentence-similarity,21874564,0.0001,-0.0385,0.016162,12393.5
+2027-01-01,Comfy-Org/Z-Image-Turbo,Community,unknown,21683315,0.0001,0.1192,0.016021,54208.3
+2027-01-01,Alibaba-NLP/gte-multilingual-base,Alibaba,sentence-similarity,16522326,0.0,-0.0316,0.012207,18481.3
+2027-01-01,jonatasgrosman/wav2vec2-large-xlsr-53-japanese,Community,automatic-speech-recognition,16457601,0.0,-0.0334,0.01216,9324.4
+2027-01-01,google-t5/t5-small,Google,translation,15270090,0.0,-0.0178,0.011282,8651.6
+2027-01-01,SC117/Qwen4-35B-A3B-abliterated-UD-GGUF,Community,image-text-to-text,14189170,0.0002,0.2648,0.010484,525524.8
+2027-01-01,hexgrad/Kokoro-82M,Community,text-to-speech,13862904,0.0006,0.0024,0.010242,18861.1
+2027-01-01,Systran/faster-whisper-small,Community,automatic-speech-recognition,13317240,0.0,0.1207,0.009839,11743.6
+2027-01-01,audio-cpp/audio.cpp-gguf,Community,text-to-speech,13301583,0.0,0.0777,0.009828,78244.6
+2027-01-01,openai/clip-vit-base-patch32,OpenAI,zero-shot-image-classification,13065438,0.0001,-0.0959,0.009653,7402.5
+2027-01-01,sentence-transformers/all-mpnet-base-v2,Sentence Transformers,sentence-similarity,12987818,0.0001,-0.1121,0.009596,7358.5
+2027-01-01,Comfy-Org/Qwen-Image-2.1,Community,text-to-image,12313374,0.0001,0.1213,0.009098,115078.3
+2027-01-01,deepseek-ai/DeepSeek-V3.2,DeepSeek,text-generation,12191740,0.0001,-0.1111,0.009008,30865.2
+2027-01-01,BAAI/bge-reranker-v2-m3,BAAI,text-classification,12146104,0.0001,-0.0547,0.008974,11896.3
+2027-01-01,timm/tf_efficientnetv2_s.in21k_ft_in1k,Hugging Face,image-classification,11869650,0.0,0.402,0.00877,8025.5
+2027-01-01,ai-coustics/quail-voice-focus,Community,audio-to-audio,10595872,0.0,-0.1077,0.007829,168188.4
+2027-01-01,FacebookAI/xlm-roberta-base,Meta,fill-mask,10586566,0.0001,0.1278,0.007822,5998.1
+2027-01-01,Qwen/Qwen3-14B,Alibaba,text-generation,10136923,0.0001,-0.0797,0.00749,16536.6
+2027-01-01,unsloth/Qwen3.8-Flash-Next-GGUF,Unsloth,image-text-to-text,9857320,0.0002,0.017,0.007283,77616.7
+2027-01-01,OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF,Community,text-generation,9648120,0.0001,0.0733,0.007128,357337.8
+2027-01-01,FacebookAI/roberta-base,Meta,fill-mask,9361691,0.0001,-0.1536,0.006917,5304.1
+2027-01-01,Comfy-Org/Wan-2.1,Community,unknown,9251503,0.0001,0.1562,0.006835,13726.3
+2027-01-01,intfloat/multilingual-e5-small,Community,sentence-similarity,9171666,0.0001,-0.1067,0.006776,7165.4
+2027-01-01,ibm-granite/granite-embedding-small-english-r2,Community,feature-extraction,9131109,0.0,-0.0562,0.006746,17163.7
+2027-01-01,unsloth/Inkling-2-Mini-GGUF,Unsloth,image-text-to-text,8954614,0.0003,-0.0476,0.006616,218405.2
+2027-01-01,amazon/chronos-2,Amazon,time-series-forecasting,8950689,0.0001,-0.0419,0.006613,20961.8
+2027-01-01,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,Community,image-text-to-text,8890351,0.0003,0.2278,0.006569,341936.6
+2027-01-01,Comfy-Org/Krea-2,Community,text-to-image,8879907,0.0001,0.2453,0.006561,44848.0
+2027-01-01,microsoft/Florence-2-base,Microsoft,image-text-to-text,8676864,0.0001,-0.0618,0.006411,9340.0
+2027-01-01,Qwen/Qwen3-0.6B,Alibaba,text-generation,8525104,0.0002,-0.128,0.006299,13907.2
+2027-01-01,sentence-transformers/paraphrase-multilingual-mpnet-base-v2,Sentence Transformers,sentence-similarity,8436673,0.0001,-0.0378,0.006233,4780.0
+2027-01-01,nomic-ai/nomic-embed-text-v1.5,Community,sentence-similarity,8387485,0.0001,0.0341,0.006197,7950.2
+2027-01-01,facebook/contriever,Meta,unknown,7943869,0.0,-0.0249,0.005869,4500.8
+2027-01-01,Xenova/all-MiniLM-L6-v2,Community,feature-extraction,7926997,0.0,-0.0187,0.005857,5920.1
+2027-01-01,unsloth/Qwen3.8-27B-GGUF,Unsloth,unknown,7841459,0.0008,-0.0526,0.005794,56010.4
+2027-01-01,ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF,Community,image-text-to-text,7726888,0.0002,-0.0347,0.005709,67190.3
+2027-01-01,BAAI/bge-large-en-v1.5,BAAI,feature-extraction,7564197,0.0001,-0.3713,0.005589,6272.1
+2027-01-01,BAAI/bge-base-en-v1.5,BAAI,feature-extraction,7472510,0.0001,-0.0466,0.005521,6191.0
+2027-01-01,MiniMaxAI/MiniMax-H3,Community,image-text-to-video,7310937,0.0011,0.0712,0.005402,46865.0
+2027-01-01,jesdga/Qwen3.8-Flash-Next-Basalt,Community,unknown,7107696,0.0,-0.097,0.005251,82647.6
+2027-01-01,AtomicChat/Inkling-2-Mini-Uncensored-GGUF,Community,image-text-to-text,6992861,0.0002,0.1009,0.005167,170557.6
+2027-01-01,bartowski/TheDrummer_Artemis-31B-v1.2-GGUF,LM Studio,any-to-any,6840687,0.0,0.3316,0.005054,70522.5
+2027-01-01,intfloat/multilingual-e5-large,Community,feature-extraction,6824125,0.0002,-0.0988,0.005042,5331.3
+2027-01-01,0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF,Community,text-generation,6773262,0.0002,0.1187,0.005004,48728.5
+2027-01-01,jesdga/Qwen4-35B-A3B-Basalt,Community,unknown,6511748,0.0002,0.163,0.004811,241175.9
+2027-01-01,openai/whisper-small,OpenAI,automatic-speech-recognition,6462875,0.0001,0.034,0.004775,4150.9
+2027-01-01,facebook/wav2vec2-base,Meta,unknown,6392556,0.0,0.3583,0.004723,3621.8
+2027-01-01,Bingsu/adetailer,Community,unknown,6318389,0.0001,-0.0576,0.004668,4697.7
+2027-01-01,turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF,Community,text-generation,6300367,0.0,0.2226,0.004655,98443.2
+2027-01-01,Comfy-Org/MOSS-Image,Community,unknown,6204207,0.0001,0.1501,0.004584,81634.3
+2027-01-01,Snowflake/snowflake-arctic-embed-l-v2.0,Community,sentence-similarity,6172856,0.0,-0.0906,0.004561,7883.6
+2027-01-01,laion/clap-htsat-fused,Community,audio-classification,6116789,0.0,-0.2105,0.004519,4325.9
+2027-01-01,synthetic0x/Qwen4-35B-A3B-Heretic-GGUF,Community,image-text-to-text,5930183,0.0001,0.0594,0.004381,219636.4
+2027-01-01,AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF,Community,image-text-to-text,5866419,0.0003,,0.004334,451263.0
+2027-01-01,ornith-ai/Ornith-1.5-9B-GGUF,Community,text-generation,5784759,0.0006,0.0084,0.004274,43169.8
+2027-01-01,huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF,Community,image-text-to-text,5677681,0.0005,0.0012,0.004195,41442.9
+2027-01-01,Comfy-Org/MiniMax-H3-Image,Community,text-to-image,5391646,0.0001,0.0293,0.003984,101729.2
+2027-01-01,laion/CLIP-ViT-B-32-laion2B-s34B-b79K,Community,zero-shot-image-classification,5370999,0.0,-0.073,0.003968,3423.2
+2027-01-01,Comfy-Org/Qwen-Image,Community,unknown,5356054,0.0001,0.2623,0.003957,10440.7
+2027-01-01,huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF,Community,image-text-to-text,5273066,0.0002,0.2576,0.003896,239684.8
+2027-01-01,facebook/opt-125m,Meta,text-generation,5149191,0.0001,-0.0441,0.003804,3037.9
+2027-01-01,sentence-transformers/all-MiniLM-L12-v2,Sentence Transformers,sentence-similarity,5130778,0.0001,0.2829,0.003791,2907.0
+2027-01-01,stabilityai/stable-diffusion-xl-base-1.0,Stability AI,text-to-image,5092021,0.0017,0.029,0.003762,4057.4
+2027-01-01,microsoft/mdeberta-v3-base,Microsoft,fill-mask,5056829,0.0001,-0.0722,0.003736,2865.1
+2027-01-01,Lightricks/LTX-Video,Community,image-to-video,5009020,0.0005,0.2175,0.003701,6332.5
+2027-01-01,unsloth/Qwen3.5-9B-GGUF,Unsloth,image-text-to-text,4927731,0.0003,,0.003641,16103.7
+2027-01-01,unsloth/Muse-Glimmer-1.5-30B-GGUF,Unsloth,image-text-to-text,4918371,0.0003,,0.003634,378336.2
+2027-01-01,Qwen/Qwen3-TTS-12Hz-1.7B-Base,Alibaba,unknown,4885252,0.0001,0.0683,0.003609,14201.3
+2027-01-01,pyannote/speaker-diarization-3.1,Community,automatic-speech-recognition,4882776,0.0013,-0.1049,0.003608,4279.4
+2027-01-01,Qwen/Qwen2.5-7B-Instruct,Alibaba,text-generation,4818645,0.0003,0.0159,0.00356,5763.9
+2027-01-01,intfloat/multilingual-e5-base,Community,sentence-similarity,4731890,0.0001,-0.0123,0.003496,3579.3
+2027-01-01,openai/whisper-base,OpenAI,automatic-speech-recognition,4729431,0.0001,-0.0267,0.003494,3037.5
+2027-01-01,ResembleAI/chatterbox,Community,text-to-speech,4691334,0.0004,0.0397,0.003466,7615.8
+2027-01-01,pyannote/speaker-diarization-community-1,Community,automatic-speech-recognition,4689003,0.0014,-0.0459,0.003464,7502.4
+2027-01-01,dphn/dolphin-2.9.1-yi-1.5-34b,Community,text-generation,4677020,0.0,-0.0251,0.003456,4887.2
+2027-01-01,openai/whisper-large-v3-turbo,OpenAI,automatic-speech-recognition,4652882,0.0008,0.0028,0.003438,5667.3
+2027-01-01,coqui/XTTS-v2,Community,text-to-speech,4594264,0.0009,-0.0129,0.003394,3970.8
+2027-01-01,handy-computer/cohere-transcribe-2.0-gguf,Community,automatic-speech-recognition,4554387,0.0,,0.003365,142324.6
+2027-01-01,Systran/faster-whisper-base,Community,automatic-speech-recognition,4547269,0.0,,0.00336,4009.9
+2027-01-01,ornith-ai/Ornith-1.5-35B-A3B-GGUF,Community,text-generation,4501353,0.0005,-0.0084,0.003326,33343.4
+2027-01-01,OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF,Community,text-generation,4488776,0.0002,,0.003316,166251.0
+2027-01-01,openai/clip-vit-large-patch14,OpenAI,zero-shot-image-classification,4476874,0.0005,-0.0253,0.003308,2536.5
+2027-01-01,nokeepai/Qwen4-35B-A3B-Unbound-GGUF,Community,image-text-to-text,4408787,0.0002,,0.003257,169568.7
+2027-01-01,Alibaba-NLP/gte-large-en-v1.5,Alibaba,sentence-similarity,4323605,0.0001,0.0106,0.003194,4389.4
+2027-01-01,autogluon/chronos-bolt-small,Amazon,time-series-forecasting,4313817,0.0,-0.0365,0.003187,5544.8
+2027-01-01,openai/gpt-oss-20b,OpenAI,text-generation,4295904,0.0013,-0.1083,0.003174,8357.8
+2027-01-01,unsloth/gemma-4-26B-A4B-it-GGUF,Unsloth,image-text-to-text,4256180,0.0003,-0.1213,0.003145,15533.5
 2026-12-31,sentence-transformers/all-MiniLM-L6-v2,Sentence Transformers,sentence-similarity,128987435,0.0,-0.0625,0.094739,73122.1
 2026-12-31,autogluon/chronos-2,Amazon,time-series-forecasting,123952731,0.0,-0.0389,0.091042,275450.5
 2026-12-31,argmaxinc/whisperkit-coreml,Community,automatic-speech-recognition,102271424,0.0,-0.0032,0.075117,98717.6

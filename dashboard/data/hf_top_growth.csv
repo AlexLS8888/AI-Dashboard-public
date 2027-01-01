@@ -1,21 +1,21 @@
 date,model_id,company,pipeline_tag,downloads_30d,likes,like_ratio,growth_7d,velocity
-2026-12-31,timm/tf_efficientnetv2_s.in21k_ft_in1k,Hugging Face,image-classification,11559150,23,0.0,0.4384,7820.8
-2026-12-31,facebook/wav2vec2-base,Meta,unknown,6245724,162,0.0,0.3883,3540.7
-2026-12-31,bartowski/TheDrummer_Artemis-31B-v1.2-GGUF,LM Studio,any-to-any,6431903,72,0.0,0.3273,66999.0
-2026-12-31,Comfy-Org/Qwen-Image,Community,unknown,5291421,582,0.0001,0.2918,10334.8
-2026-12-31,Comfy-Org/Wan-2.2,Community,image-to-video,26012293,1169,0.0,0.2813,49927.6
-2026-12-31,huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF,Community,image-text-to-text,5081170,951,0.0002,0.2643,241960.5
-2026-12-31,turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF,Community,text-generation,6196272,50,0.0,0.2593,98353.5
-2026-12-31,Lightricks/LTX-Video,Community,image-to-video,4963852,2500,0.0005,0.2465,6283.4
-2026-12-31,Comfy-Org/Krea-2,Community,text-to-image,8533372,1017,0.0001,0.232,43316.6
-2026-12-31,SC117/Qwen4-35B-A3B-abliterated-UD-GGUF,Community,image-text-to-text,13229152,2344,0.0002,0.2187,508813.5
-2026-12-31,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,Community,image-text-to-text,8377118,3037,0.0004,0.1846,335084.7
-2026-12-31,Comfy-Org/Wan-2.1,Community,unknown,9215768,1086,0.0001,0.1844,13693.6
-2026-12-31,FacebookAI/xlm-roberta-base,Meta,fill-mask,10760210,915,0.0001,0.178,6099.9
-2026-12-31,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,Community,image-text-to-text,21597927,5505,0.0003,0.1759,830689.5
-2026-12-31,unsloth/Qwen4-35B-A3B-GGUF,Unsloth,image-text-to-text,50615288,5429,0.0001,0.1679,1874640.3
-2026-12-31,Comfy-Org/MOSS-Image,Community,unknown,6055283,848,0.0001,0.1581,80737.1
-2026-12-31,jesdga/Qwen4-35B-A3B-Basalt,Community,unknown,6295536,1410,0.0002,0.1473,242136.0
-2026-12-31,Systran/faster-whisper-small,Community,automatic-speech-recognition,13336351,118,0.0,0.1423,11770.8
-2026-12-31,Comfy-Org/Z-Image-Turbo,Community,unknown,21327932,1128,0.0001,0.1256,53453.5
-2026-12-31,openai/whisper-small,OpenAI,automatic-speech-recognition,6556606,677,0.0001,0.1219,4213.8
+2027-01-01,timm/tf_efficientnetv2_s.in21k_ft_in1k,Hugging Face,image-classification,11869650,23,0.0,0.402,8025.5
+2027-01-01,facebook/wav2vec2-base,Meta,unknown,6392556,162,0.0,0.3583,3621.8
+2027-01-01,bartowski/TheDrummer_Artemis-31B-v1.2-GGUF,LM Studio,any-to-any,6840687,73,0.0,0.3316,70522.5
+2027-01-01,sentence-transformers/all-MiniLM-L12-v2,Sentence Transformers,sentence-similarity,5130778,361,0.0001,0.2829,2907.0
+2027-01-01,SC117/Qwen4-35B-A3B-abliterated-UD-GGUF,Community,image-text-to-text,14189170,2379,0.0002,0.2648,525524.8
+2027-01-01,Comfy-Org/Qwen-Image,Community,unknown,5356054,583,0.0001,0.2623,10440.7
+2027-01-01,huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF,Community,image-text-to-text,5273066,962,0.0002,0.2576,239684.8
+2027-01-01,Comfy-Org/Wan-2.2,Community,image-to-video,26326132,1171,0.0,0.2475,50433.2
+2027-01-01,Comfy-Org/Krea-2,Community,text-to-image,8879907,1022,0.0001,0.2453,44848.0
+2027-01-01,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,Community,image-text-to-text,8890351,3046,0.0003,0.2278,341936.6
+2027-01-01,turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF,Community,text-generation,6300367,51,0.0,0.2226,98443.2
+2027-01-01,Lightricks/LTX-Video,Community,image-to-video,5009020,2503,0.0005,0.2175,6332.5
+2027-01-01,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,Community,image-text-to-text,22673218,5572,0.0002,0.1984,839748.8
+2027-01-01,unsloth/Qwen4-35B-A3B-GGUF,Unsloth,image-text-to-text,53237403,5499,0.0001,0.198,1901335.8
+2027-01-01,jesdga/Qwen4-35B-A3B-Basalt,Community,unknown,6511748,1419,0.0002,0.163,241175.9
+2027-01-01,Comfy-Org/Wan-2.1,Community,unknown,9251503,1087,0.0001,0.1562,13726.3
+2027-01-01,Comfy-Org/MOSS-Image,Community,unknown,6204207,849,0.0001,0.1501,81634.3
+2027-01-01,FacebookAI/xlm-roberta-base,Meta,fill-mask,10586566,916,0.0001,0.1278,5998.1
+2027-01-01,Comfy-Org/Qwen-Image-2.1,Community,text-to-image,12313374,1451,0.0001,0.1213,115078.3
+2027-01-01,Systran/faster-whisper-small,Community,automatic-speech-recognition,13317240,118,0.0,0.1207,11743.6
